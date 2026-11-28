@@ -1,0 +1,1830 @@
+{
+ "storage": "GitHub Releases yossefeini20-web/eini-podcast-audio (current release audio-v1)",
+ "feed_guid_scheme": "youtube:<video id>",
+ "episodes": [
+  {
+   "guid": "youtube:VkggU9vVT24",
+   "title": "להפעיל רובוט או לגדל נשמה? הסוד שיהפוך את החינוך לחוויה | סדרת החינוך #4 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/VkggU9vVT24.mp3",
+   "size": 47830238,
+   "sha256": "c1d61628a73a06e2129d0063289cb56746d20c247685afa4e189dec6b409c8e7",
+   "art": null
+  },
+  {
+   "guid": "youtube:hpKTm6A9p0Q",
+   "title": "כמה שווה כבוד הזולת? | גדלות שמתחילה בוויתור | סדרת המידות #4 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/hpKTm6A9p0Q.mp3",
+   "size": 30376868,
+   "sha256": "096ea447486f2052ab05a086085b575e6d69a87707e9647d8d9c646eca4c12d0",
+   "art": null
+  },
+  {
+   "guid": "youtube:dQ4VyExS2wE",
+   "title": "כמה שווה ברכה אחת? | סיפורים מופלאים על כוחן של הברכות | סדרת המוסר – הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/dQ4VyExS2wE.mp3",
+   "size": 43627545,
+   "sha256": "013d6836f24a33f380727ba5430e53cd2772ba0c20edae171877cb36ad67ec20",
+   "art": null
+  },
+  {
+   "guid": "youtube:y79OrK9mAjQ",
+   "title": "האם תוכחה יכולה להפוך ללשון הרע? | על קצה הלשון #43 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/y79OrK9mAjQ.mp3",
+   "size": 1476851,
+   "sha256": "5f976b8c4cb24f29bdb2d4d5c8ae96db951caf72044e6dc1c3f9821ed14975b3",
+   "art": null
+  },
+  {
+   "guid": "youtube:LNBVGWL35l4",
+   "title": "התרמית של כוס המים והקוד הסודי של הרב אליהו | סוד הדרך ארץ | סדרת המידות #7 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/LNBVGWL35l4.mp3",
+   "size": 35286766,
+   "sha256": "93c01e518d1cbf005c720aa261606830ea472bf3a854570b2b980498254f97db",
+   "art": null
+  },
+  {
+   "guid": "youtube:aWy0YEfJRog",
+   "title": "כך תינצלו מעין הרע! | שיעור חובה עם סיפורים מדהימים | סדרת המידות #6 – הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/aWy0YEfJRog.mp3",
+   "size": 33426312,
+   "sha256": "d1daec7842a2a928b052574d0a9ef5281bd0eaf99bf6d43e210654582c718283",
+   "art": null
+  },
+  {
+   "guid": "youtube:JERRzVvUHd8",
+   "title": "החסד שחזר אחרי 30 שנה! | סיפורים מדהימים על כוחה של הכנסת אורחים | סדרת המידות #7 – הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/JERRzVvUHd8.mp3",
+   "size": 45836591,
+   "sha256": "2cda2f1bf2b587319272ddf39d0cadb9a29c981d01395d5151d0fb0a452b244f",
+   "art": null
+  },
+  {
+   "guid": "youtube:Tbtwmi3tj-A",
+   "title": "למה לבקש \"כוס מים\" עלול לקצר את החיים? | סדרת המידות #Shorts - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Tbtwmi3tj-A.mp3",
+   "size": 2493132,
+   "sha256": "7bfc1b72df9d6e13d5c967a3a57854d014b2c73fff41cb7c9ec429acd3823506",
+   "art": null
+  },
+  {
+   "guid": "youtube:fVQojDEh-GU",
+   "title": "המיתוסים הגדולים בהלכות אבלות | מה מותר ואסור באמת? | הלכות אבלות #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/fVQojDEh-GU.mp3",
+   "size": 41972110,
+   "sha256": "fb7764db108cd0799ebc7f5d8042164b8c200d25282a712361fa9e63737f3bfe",
+   "art": null
+  },
+  {
+   "guid": "youtube:U4A2LUbJt4I",
+   "title": "רפואה בשבת | עצירת דימום, קומפרסים, תלישת ציפורניים ושיכוך כאבי שיניים | הלכה #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/U4A2LUbJt4I.mp3",
+   "size": 28019611,
+   "sha256": "94bb1d439349eb1754efc1f6d2c2c96687b563e073ee609f4407778fae183d18",
+   "art": null
+  },
+  {
+   "guid": "youtube:9WfldxY-kgU",
+   "title": "השאלה שעוצרת את השפע | סוד האמונה מול דקדוקי עניות | לימוד ספר מלכים #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/9WfldxY-kgU.mp3",
+   "size": 43209068,
+   "sha256": "4bc62e5bf3b24065b8eed5fc1ed3ec50d4532cab213505e71bc7d537808b0607",
+   "art": null
+  },
+  {
+   "guid": "youtube:Lknp8qDDcu8",
+   "title": "איך נמנעים מ\"אפקט הדומינו\" של החטא? | ספר מלכים פרקים ט\"ו-ט\"ז #1  | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Lknp8qDDcu8.mp3",
+   "size": 41883078,
+   "sha256": "66ddd5759a7e495d19916147fec747c6ae45e8ce43916f452bbd0610721015a9",
+   "art": null
+  },
+  {
+   "guid": "youtube:Fy25Y-xPSlo",
+   "title": "התלמיד חכם שהפך לכופר | חידת המלך אחאב ונס תחיית המתים | ספר מלכים פרקים ט\"ז-י\"ז  #2 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Fy25Y-xPSlo.mp3",
+   "size": 49315789,
+   "sha256": "d7a8df7b2a6f787134978e1bb8b8659cab5b4a722d5bcbeeed0b7c781b96a5d4",
+   "art": null
+  },
+  {
+   "guid": "youtube:mB1yEblHBko",
+   "title": "כשרחמנות הופכת לחטא: הטעות של אחאב שעלתה לו במלכותו | ספר מלכים פרק כ׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/mB1yEblHBko.mp3",
+   "size": 45857880,
+   "sha256": "35251655b35bdb5adc7ac48c9747e78cc493cf7b1d5984f81c1db7611cba0e98",
+   "art": null
+  },
+  {
+   "guid": "youtube:OYHkdSpDtGk",
+   "title": "המלכודת של נביא השקר והנס שנוגד את הטבע | לימוד ספר מלכים א׳ פרק יג׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/OYHkdSpDtGk.mp3",
+   "size": 45308678,
+   "sha256": "3781a2c0f1b7b80565b19842b6903a953a855e7be98bb8164880496c869018c5",
+   "art": null
+  },
+  {
+   "guid": "youtube:PUPLqgwlUCw",
+   "title": "המחיר הכבד של הלבנת פנים | לימוד ספר מלכים א׳ פרק יד׳ ופרק טו׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/PUPLqgwlUCw.mp3",
+   "size": 47436496,
+   "sha256": "8b41348a704590f66b03edd088fabbb79d5ca61961e118b56430e6457a24914f",
+   "art": null
+  },
+  {
+   "guid": "youtube:bSfC_jnje0s",
+   "title": "מדוע אובדן הביטחון הפיץ את מלכות ישראל? | לימוד ספר מלכים א׳ פרק טו׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/bSfC_jnje0s.mp3",
+   "size": 41210693,
+   "sha256": "587906b75f634c08ea092f4fbeb5a9663ecb2698ce992c6114a12b78cb1abb3d",
+   "art": null
+  },
+  {
+   "guid": "youtube:D7Q5igUW8F0",
+   "title": "האירוע שגרם לאליהו הנביא להפסיד את הנבואה | לימוד ספר מלכים - מלכים א' פרקים י\"ח-י\"ט - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/D7Q5igUW8F0.mp3",
+   "size": 54000903,
+   "sha256": "e971efb99de228bb429b9d7266885cbccb739faaf01574956b8af625dc52ef6e",
+   "art": null
+  },
+  {
+   "guid": "youtube:1sVv4UEYndM",
+   "title": "מי שמרחם על אכזרים סופו להתאכזר על רחמנים | לימוד ספר מלכים - מלכים א' פרק כ\"א - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/1sVv4UEYndM.mp3",
+   "size": 4922869,
+   "sha256": "ba2b326a9c7cfe2cf1379b0fe0a3ac41a63cc95a9bc5173dec440c3f5730b4b6",
+   "art": null
+  },
+  {
+   "guid": "youtube:qsbn5BIbA3U",
+   "title": "אחאב ויהושפט נלחמים בארם ברמות גלעד | ספר מלכים א' - פרק כ\"ב - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/qsbn5BIbA3U.mp3",
+   "size": 45864131,
+   "sha256": "38e8305ca85abef1f1d9f5c655cf66c5230f3b71617637dee5d9d14bbbe3c876",
+   "art": null
+  },
+  {
+   "guid": "youtube:IzddWhv92Ho",
+   "title": "אליהו הנביא מוכיח את המלך אחזיה על בעל זבוב | לימוד ספר מלכים - מלכים ב' פרק א' - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/IzddWhv92Ho.mp3",
+   "size": 26067009,
+   "sha256": "1c2da476b501447c04a01112722da62d18f2261f28e32a5408a80931704d431f",
+   "art": null
+  },
+  {
+   "guid": "youtube:dMgp7JAfgjo",
+   "title": "אליהו הנביא עולה בסערה השמימה | לימוד ספר מלכים - מלכים ב' פרק ב' #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/dMgp7JAfgjo.mp3",
+   "size": 22230122,
+   "sha256": "99e2b9344052acdbdba7e856dfcf84571c1561b9d2eb55de82c55a70c0793548",
+   "art": null
+  },
+  {
+   "guid": "youtube:rKA_NEUdZjE",
+   "title": "ניסי אלישע | בקיעת הירדן וריפוי המים ביריחו | לימוד ספר מלכים - מלכים ב' פרק ב' #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/rKA_NEUdZjE.mp3",
+   "size": 42250186,
+   "sha256": "9a07f2ecb35fb37e3092d9c7e0fa88ca125dfd84b5000cd5fb50aa3f2f6b94b4",
+   "art": null
+  },
+  {
+   "guid": "youtube:S9oKtvFlgEE",
+   "title": "כוחה של האמונה והנס במלחמה מול מלך מואב | לימוד ספר מלכים - מלכים ב' פרק ג' - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/S9oKtvFlgEE.mp3",
+   "size": 46460693,
+   "sha256": "3ee178d264f0e7f90a33d347b2724e16572b73111c9dd9cf58df5c66f1f0ace3",
+   "art": null
+  },
+  {
+   "guid": "youtube:uGH4IgTJhaY",
+   "title": "אשת עובדיה ונס השמן שלא פסק | לימוד ספר מלכים - מלכים ב' פרק ד' - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/uGH4IgTJhaY.mp3",
+   "size": 41218520,
+   "sha256": "97790d1c0773acc3c5b132b3d2fe7c6502b7d377644929fc984a1242a007d6b4",
+   "art": null
+  },
+  {
+   "guid": "youtube:GnUgveObZGE",
+   "title": "צרעת נעמן ונס הריפוי שהוביל לקידוש ה' | לימוד ספר מלכים ב׳ פרק ה׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/GnUgveObZGE.mp3",
+   "size": 44848186,
+   "sha256": "cb4a11fc6bb73067e90a4d1523a74164c5e33aebfd680b6ec5c4d983ba6bb802",
+   "art": null
+  },
+  {
+   "guid": "youtube:xlm0QX__Tvk",
+   "title": "החץ שפגע בקשקש והסוד הנסתר של הצרעת: סיפורו של נעמן | מלכים ב׳ פרק ה׳ (הפטרת תזריע) - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/xlm0QX__Tvk.mp3",
+   "size": 44848222,
+   "sha256": "1866c0b522d688d006094e607c39e7530fd35107a917a7f0245d77ad2083f363",
+   "art": null
+  },
+  {
+   "guid": "youtube:wgC4loeyzS0",
+   "title": "הברזל הצף בירדן ומארב הרפאים של צבא ארם | לימוד ספר מלכים ב׳ פרק ו׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/wgC4loeyzS0.mp3",
+   "size": 33881777,
+   "sha256": "9e1bb592cd9c1c4b3bf92214daf90cae0708c197a7094fc1f6064b5723c57dab",
+   "art": null
+  },
+  {
+   "guid": "youtube:YqBCfDjjVOk",
+   "title": "ארבעה מצורעים | הבשורה ששינתה את גורל השומרון | לימוד ספר מלכים ב׳ פרק ז׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/YqBCfDjjVOk.mp3",
+   "size": 32480581,
+   "sha256": "bf9cc8bce91ea298c91bbc04186fa9804ace34ca730e3262f9bf26bcf2c31e36",
+   "art": null
+  },
+  {
+   "guid": "youtube:8_v7sJ1u0hQ",
+   "title": "משיחת יהוא ומפלת יורם ואחזיהו | לימוד ספר מלכים - מלכים ב' פרק ט' - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/8_v7sJ1u0hQ.mp3",
+   "size": 40364320,
+   "sha256": "bdfc028bcdc2824321b342654ec62164960decc90e778d08627aeb83f7d94deb",
+   "art": null
+  },
+  {
+   "guid": "youtube:UERBlY8MMBs",
+   "title": "סיום מלכות אחזיהו ונפילתה של איזבל | לימוד ספר מלכים - מלכים ב' פרק ט' - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/UERBlY8MMBs.mp3",
+   "size": 17154430,
+   "sha256": "960179c59631d3c35ce6165ea348886d2a82475074a84f8ee665204a7fc96a44",
+   "art": null
+  },
+  {
+   "guid": "youtube:pJPvXaW9hIQ",
+   "title": "הדרמה מאחורי הכתר וההתנקשות המדויקת במלך יואש | לימוד ספר מלכים ב׳ פרק יא׳ ופרק יב׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/pJPvXaW9hIQ.mp3",
+   "size": 36918387,
+   "sha256": "51171707816e43ad6a3732d40dffd28ca8d2167bb4b4da3ff36f5a7624d590fe",
+   "art": null
+  },
+  {
+   "guid": "youtube:Zl1QeiDI7jU",
+   "title": "נפילתו של המלך יואש | לימוד ספר מלכים ב׳ פרק יב׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Zl1QeiDI7jU.mp3",
+   "size": 40268365,
+   "sha256": "479a98c3b653800c6047d35be89be240af5b0968777dc89c84aaa7a1dd8fc718",
+   "art": null
+  },
+  {
+   "guid": "youtube:Jk6d-zlKtdA",
+   "title": "אמציה נלחם במלך ישראל | לימוד ספר מלכים ב׳ פרק יד׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Jk6d-zlKtdA.mp3",
+   "size": 35757858,
+   "sha256": "4e5214ac6145e945da7bfb2e5a557444560590cef8c83d8242093973e16237db",
+   "art": null
+  },
+  {
+   "guid": "youtube:nmesWas2gQc",
+   "title": "הגויים בשומרון, האריות שנשלחו משמיים | לימוד ספר מלכים ב׳ פרק יז׳ - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/nmesWas2gQc.mp3",
+   "size": 13855468,
+   "sha256": "90b65d1c5952be82ecba4f313199944977cc4c97c49d781942bf8897b9ea4d04",
+   "art": null
+  },
+  {
+   "guid": "youtube:NL_VnRe1bIU",
+   "title": "האיש שהוריד אש מהשמיים 3 פעמים! | סיום מלכים א' ותחילת מלכים ב' - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/NL_VnRe1bIU.mp3",
+   "size": 43922821,
+   "sha256": "d6572ca0f358fa08e02be3187af5cfd1cb23831102c13df050498e315a3cd74f",
+   "art": null
+  },
+  {
+   "guid": "youtube:_4KdtiLCg3Q",
+   "title": "הלילה שבו 370 מיליון חיילים מתו: הנס המצמרר של חזקיהו המלך | מלכים - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/_4KdtiLCg3Q.mp3",
+   "size": 39798823,
+   "sha256": "8d922d7e14b49ff4947f277ba8baf61063b01a036ef49730ee0e5c942b1d2b02",
+   "art": null
+  },
+  {
+   "guid": "youtube:C7z0QRE1ncE",
+   "title": "תקועים באלעד עם תינוקות | הכנסת האורחים המדהימה שחוללה נס גלוי | חגים ומועדים #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/C7z0QRE1ncE.mp3",
+   "size": 11890044,
+   "sha256": "714766152e94b870140962ada7448d5f6e125bee52619c15910e14fad4da57e8",
+   "art": null
+  },
+  {
+   "guid": "youtube:kqh_vbinakU",
+   "title": "הסוד של ליל הסדר: המילה האחת שתשנה לכם את המזל | חגים ומועדים #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/kqh_vbinakU.mp3",
+   "size": 31597519,
+   "sha256": "570c8e277fb39b71691798582afc4e6f2e440d93d383b03d9cbde1d590575041",
+   "art": null
+  },
+  {
+   "guid": "youtube:ZRcEO2aj8Ac",
+   "title": "השכר של חצי מצווה | הכנה לחג השבועות | חגים ומועדים #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/ZRcEO2aj8Ac.mp3",
+   "size": 41529776,
+   "sha256": "c279af922b46bf23f7c33c11de09355d2e75bd469cfae8c5ed9aee18b6054f7d",
+   "art": null
+  },
+  {
+   "guid": "youtube:MnTJMH3-vwU",
+   "title": "הכוח האדיר של ישיבה בסוכה | סגולות וסיפורים מופלאים על מצוות הסוכה | חגים ומועדים #4 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/MnTJMH3-vwU.mp3",
+   "size": 41977784,
+   "sha256": "a18475ebd30d4e7fa919b78e36702368627231a4bf656717f63df3b93df94688",
+   "art": null
+  },
+  {
+   "guid": "youtube:EIYNOC5bo_s",
+   "title": "איך להיות שמח בכל מצב? | השיעור הזה בשבילך! - אל תפספס | חגים ומועדים #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/EIYNOC5bo_s.mp3",
+   "size": 53057022,
+   "sha256": "10e661cc4e7ada3b568fd283d3ca8ac5c46f6b1a738b744eaa91d46d2d736aba",
+   "art": null
+  },
+  {
+   "guid": "youtube:tcJuNjkbBPg",
+   "title": "הכוח העצום של ארבעת המינים | סגולות וישועות שלא הכרתם | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tcJuNjkbBPg.mp3",
+   "size": 10450852,
+   "sha256": "ba1ebe00487433b396188ab02904e6a3fe824f4fc411c632b3d4b7382b2382a7",
+   "art": null
+  },
+  {
+   "guid": "youtube:zfivd0F4fA8",
+   "title": "סליחות אחרונות | ערב יום הכיפורים | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/zfivd0F4fA8.mp3",
+   "size": 44344690,
+   "sha256": "93195897bc2c37ff9ff265e03ff408b85593373764858d64edbe8f5663e1c7e5",
+   "art": null
+  },
+  {
+   "guid": "youtube:r0gU-JRxzkY",
+   "title": "לא המדרש הוא העיקר אלא מעשה | הסוד של דוגמה אישית בחינוך | סדרת החינוך #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/r0gU-JRxzkY.mp3",
+   "size": 38167228,
+   "sha256": "345096beb79fc65327dd0948d55837529a78b2936f0f780a567749d8d85f8f9c",
+   "art": null
+  },
+  {
+   "guid": "youtube:R70bzKvgb30",
+   "title": "למה שאול המלך קינא בדוד? | סוד המלחמה בקנאה בתוך הבית | סדרת החינוך #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/R70bzKvgb30.mp3",
+   "size": 37017417,
+   "sha256": "3f68af48e004f79cc7f6b64ac3db45357dba75b2bd2b8b7a8aa1dade665cd83d",
+   "art": null
+  },
+  {
+   "guid": "youtube:P-nUcVdSByY",
+   "title": "האטום של ההורים | מתי ואיך נכון להעניש ילדים? | סדרת החינוך #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/P-nUcVdSByY.mp3",
+   "size": 43262965,
+   "sha256": "d4ea33bd429e862819e964a675f70caa697f4fa636ef839b1bcd23643db368a0",
+   "art": null
+  },
+  {
+   "guid": "youtube:xnRS0ov1-Uk",
+   "title": "המילה האחת ששינתה חיים | הסוד לחינוך מתוך כבוד וסבלנות | סדרת החינוך #6 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/xnRS0ov1-Uk.mp3",
+   "size": 42665510,
+   "sha256": "2165a7c642a731fe7d348aba6b90326dd7bc42f22dc2e8849c953cde4090f57a",
+   "art": null
+  },
+  {
+   "guid": "youtube:Dn5ZMfSE60A",
+   "title": "הילד הוא לא שעיר לעזאזל | הסכנה שבסכסוכי הורים | סדרת החינוך #7 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Dn5ZMfSE60A.mp3",
+   "size": 4041990,
+   "sha256": "b81bba35b1c223ec6825d28eb6dcc8b0685280fb1a095962f9ef84f409a92337",
+   "art": null
+  },
+  {
+   "guid": "youtube:wsvZsdNm-IY",
+   "title": "תפסיקו לקנות להם מתנות | מה ילדים באמת צריכים מכם? | סדרת החינוך #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/wsvZsdNm-IY.mp3",
+   "size": 45366354,
+   "sha256": "4fbffa656ceef48c2502c02fb185d788435dd0280b54102d42f7cce2b34c7c07",
+   "art": null
+  },
+  {
+   "guid": "youtube:WRGQ0jSL0oE",
+   "title": "הסוד לגידול בנים לתפארת | מסירות הנפש והיסודות לחינוך טהור | סדרת החינוך #9 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/WRGQ0jSL0oE.mp3",
+   "size": 47389188,
+   "sha256": "2cdfb9b984c6add8aa2ba1aef824ff4700da1b7b104413ff0f6996bf14e0b2a9",
+   "art": null
+  },
+  {
+   "guid": "youtube:11-lK8_nWgg",
+   "title": "הטעות שהורסת את חינוך הילדים! | הסכנה שבפינוק והכוח של דוגמה אישית | סדרת החינוך #10 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/11-lK8_nWgg.mp3",
+   "size": 39356554,
+   "sha256": "03bf1737bdd2dd1f73963b8c3a1dccb81b81ad5ce3cd4325682751c9bbcd935d",
+   "art": null
+  },
+  {
+   "guid": "youtube:61jIaoeOBhI",
+   "title": "7,000 שנה בשביל לתפור כפתור? סוד ניצול הזמן | סדרת המוסר #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/61jIaoeOBhI.mp3",
+   "size": 40078737,
+   "sha256": "38672b641a78f5de3461cf2d88b5fd220a6ce074d1874ae382d465e210ae51a8",
+   "art": null
+  },
+  {
+   "guid": "youtube:4O8HJM8J9vU",
+   "title": "תחפושת של אריה או עמל של שור? לעמול! להזיע! להשיג! | סדרת המוסר #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/4O8HJM8J9vU.mp3",
+   "size": 40661490,
+   "sha256": "c73fbc8a19d548fe6ed2f91192598cdc4f573f2c3e880f461e2a3b0d73ce3945",
+   "art": null
+  },
+  {
+   "guid": "youtube:YStPRG0gMuY",
+   "title": "החיוך שהציל מהנאצים | הכוח המאגי של מאור פנים | סדרת המוסר #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/YStPRG0gMuY.mp3",
+   "size": 43312804,
+   "sha256": "7d755102afb0e8ca4df21503bdc400e8ae7d9adb348d49bd7efe49ee31af2f6f",
+   "art": null
+  },
+  {
+   "guid": "youtube:0wFOXSuDXvE",
+   "title": "מי באמת שולט לכם במוח? סוד ההשפעה החברתית | סדרת המוסר #4 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/0wFOXSuDXvE.mp3",
+   "size": 39651160,
+   "sha256": "01bb872e63808cd0830f65848eaeca45cdb48a43440df18542c40bb785bf4404",
+   "art": null
+  },
+  {
+   "guid": "youtube:itcqzCAv6-s",
+   "title": "השאלה הראשונה שישאלו אתכם בשמיים | סוד ההצלחה והיושר בעסקים | סדרת המוסר #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/itcqzCAv6-s.mp3",
+   "size": 45939392,
+   "sha256": "51cc50709c5697c305ab5f92108099bcb02ed5d295bddf808ebf9597be57bb48",
+   "art": null
+  },
+  {
+   "guid": "youtube:dGE4uEPfcis",
+   "title": "האם הכסף שלך באמת שלך? היושר והפרנסה בנחת | סדרת המוסר #6 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/dGE4uEPfcis.mp3",
+   "size": 28092290,
+   "sha256": "1757c788ab4d4c1a456c16bd7758231722275a87135ba9f0e6837287ad342aaf",
+   "art": null
+  },
+  {
+   "guid": "youtube:IAwL28OYcXQ",
+   "title": "החופש האחרון שנותר לאדם | סוד כוח הבחירה ברגעי משבר | סדרת המוסר #7 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/IAwL28OYcXQ.mp3",
+   "size": 40207902,
+   "sha256": "36fda47b1340c25aac058b6968625eca932aecaa8637a85dabd4dce6a33942c0",
+   "art": null
+  },
+  {
+   "guid": "youtube:rmRRol1K9QQ",
+   "title": "עוצמתה של תפילה ותפילת השל\"ה | למה דמעות של הורים תמיד פועלות? | סדרת המוסר #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/rmRRol1K9QQ.mp3",
+   "size": 43365815,
+   "sha256": "81f3e555a433a357a285dc4302d98845dac1dc8840a1fa67616d21888a1da4a4",
+   "art": null
+  },
+  {
+   "guid": "youtube:HlNljDgXiD4",
+   "title": "כבוד תורה | למה תלמיד חכם הוא ה\"ביטוח\" שלכם בעולם הבא? | סדרת המוסר #10 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/HlNljDgXiD4.mp3",
+   "size": 36234059,
+   "sha256": "215787adf221890882d8c6c655e82552f59b420257ebde8a3004b6d52bb95105",
+   "art": null
+  },
+  {
+   "guid": "youtube:COE1H_aKQQE",
+   "title": "כוח הרצון | למה השמיים מגשימים גם משאלות של שיכורים? | סדרת המוסר #11 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/COE1H_aKQQE.mp3",
+   "size": 36553794,
+   "sha256": "940a16b1bc55a5b9add376fb99b2a6f967dbd6d5342d38de72057e8458431c05",
+   "art": null
+  },
+  {
+   "guid": "youtube:_nTYqmpv2Y4",
+   "title": "כשהארמון נופל והמיתר נקרע | איך הופכים את הבוץ של החיים ליהלומים? | סדרת המוסר #12 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/_nTYqmpv2Y4.mp3",
+   "size": 36903025,
+   "sha256": "250af33ef7eaf3f91a3707f0e758a09600060f97f78d74e36e0b8e3a1f8d44bc",
+   "art": null
+  },
+  {
+   "guid": "youtube:w9e2-A1FKbA",
+   "title": "עץ פלסטיק לא מצמיח עלים | סוד האמונה המזקקת מתוך הייסורים | סדרת המוסר #13 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/w9e2-A1FKbA.mp3",
+   "size": 42062715,
+   "sha256": "2af5abe0f5cf611f787a61e80248310c2d0598a387433fe965c01e558482b1d9",
+   "art": null
+  },
+  {
+   "guid": "youtube:uZOLN4gbZEw",
+   "title": "משימת חיינו היא להביא את הגאולה | למה קשה לבכות על חורבן בית המקדש? | סדרת המוסר #13 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/uZOLN4gbZEw.mp3",
+   "size": 41039258,
+   "sha256": "55881d09d11ff5c06edfeaea44455cb1efb2f82cd2a150c922f69ef30d07db01",
+   "art": null
+  },
+  {
+   "guid": "youtube:zJTNoLHJHH0",
+   "title": "הכתובת על זרועו של הנוסע המסתורי והמלאך שנשלח לקצות החושן | סדרת המוסר #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/zJTNoLHJHH0.mp3",
+   "size": 8586379,
+   "sha256": "333130a506cff99435b7e649d2ea809ca73ac6afd5d1e7ea65c134c9ed9bc9d1",
+   "art": null
+  },
+  {
+   "guid": "youtube:o3F4Bnw6Jls",
+   "title": "הילד חזר הביתה עם עגיל? ההכלה בקירוב רחוקים לפי גדולי ישראל | סדרת המוסר #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/o3F4Bnw6Jls.mp3",
+   "size": 46816796,
+   "sha256": "72f33c3fda6cd08cf5575e6918d0987852434f5cb69d1f66551f08f45120e6e9",
+   "art": null
+  },
+  {
+   "guid": "youtube:Zk7FE6LIBs8",
+   "title": "הטעות בכשרות שעלולה להרוס את הילדים שלך! | סדרת המוסר #15 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Zk7FE6LIBs8.mp3",
+   "size": 36107703,
+   "sha256": "393a652218984907ac0ac6076bb128b3b77fba716b6237ed00bdbb52df4af006",
+   "art": null
+  },
+  {
+   "guid": "youtube:h8dYKfn84P4",
+   "title": "מה באמת קורה בבית דין של מעלה? | כך דנים אדם בשמיים | סדרת המוסר #16 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/h8dYKfn84P4.mp3",
+   "size": 41377459,
+   "sha256": "7ed55e26827392fceeb32ad7ce6ec464d8e3ada48dbf417a2df9dc96a6e27ac2",
+   "art": null
+  },
+  {
+   "guid": "youtube:XSJwgxaFq_s",
+   "title": "האם באמת יש חטא שאי אפשר לתקן? כוחה הבלתי נתפס של התשובה | סדרת המוסר #17 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/XSJwgxaFq_s.mp3",
+   "size": 37757211,
+   "sha256": "48b2fc7a3d9ba526566c72c556fc3ec5c8e99dab3d10e8d430c70017e0d1b7f2",
+   "art": null
+  },
+  {
+   "guid": "youtube:CE0ef8LnGCY",
+   "title": "למה אף פעם לא עשינו תשובה באמת? | סדרת המוסר #18 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/CE0ef8LnGCY.mp3",
+   "size": 40122288,
+   "sha256": "3ee5719760a1f362c670dc608291efc9d770293f14195e41db2a0725f255a786",
+   "art": null
+  },
+  {
+   "guid": "youtube:EraVrhT7Y3w",
+   "title": "למה אנחנו מגיעים לראש השנה כפויי טובה? הסוד שיפתח לכם את השנה | סדרת המוסר #19 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/EraVrhT7Y3w.mp3",
+   "size": 39656846,
+   "sha256": "5ecc974f974359caf97174b6c8af6df850b01d6528aa58b130ce9a4c51534f1f",
+   "art": null
+  },
+  {
+   "guid": "youtube:RvUEKF0TRl4",
+   "title": "על זה ידונו אותך בראש השנה! | העבירות הקלות שמכריעות את המשפט | סדרת המוסר #20 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/RvUEKF0TRl4.mp3",
+   "size": 41090655,
+   "sha256": "a8a27997084663dff832ea5f44f587bc0bbed26f6665a3230a069da0d45a4f0f",
+   "art": null
+  },
+  {
+   "guid": "youtube:Bb3_acmM8KM",
+   "title": "כוחה של קבלה קטנה שמשנה את המציאות | סדרת המוסר #21 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Bb3_acmM8KM.mp3",
+   "size": 44377327,
+   "sha256": "2f3df1ff19dcdeb5569c705b4d2aeabb4eda3db19efdb9454e092ee8e6453aa7",
+   "art": null
+  },
+  {
+   "guid": "youtube:DKRAPQBbh8Q",
+   "title": "אל תתפשר על הקדושה! | סיפורים מופלאים שישנו לכם את החשיבה | סדרת המוסר #22 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/DKRAPQBbh8Q.mp3",
+   "size": 47248126,
+   "sha256": "80987797d39635be5ba75675a037ae44cf283e2f0a3bb5868ae3db991ffec824",
+   "art": null
+  },
+  {
+   "guid": "youtube:nizgWlHsAp0",
+   "title": "איך משנים את החיים ב-3 שניות? סוד הסבלנות והאיפוק | סדרת המידות #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/nizgWlHsAp0.mp3",
+   "size": 35104305,
+   "sha256": "10c4b4fe4da17b34926519a9f71c83f61bc7ef4d684003f43e1f70ca33e5d4d9",
+   "art": null
+  },
+  {
+   "guid": "youtube:tWBU1KAuhvE",
+   "title": "הרופאים שנרתעו והחיבוק של האמא | סוד אהבת הבריות | סדרת המידות #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tWBU1KAuhvE.mp3",
+   "size": 34216871,
+   "sha256": "ef526d727aaa14deabf6a7afcc67db0bf183b2dfd7845ee3d4b8479af3366c31",
+   "art": null
+  },
+  {
+   "guid": "youtube:kCHm7Yjb47w",
+   "title": "הסמרטוטים בבית של הרב קנייבסקי ומחיר הוותרנות | סוד שבירת האגו | סדרת המידות #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/kCHm7Yjb47w.mp3",
+   "size": 39586316,
+   "sha256": "000e22dd537cd34bc4c41f335c2d4a79715d1bc2c33892b49f6e24737fec2d08",
+   "art": null
+  },
+  {
+   "guid": "youtube:6hfKl1mlanw",
+   "title": "הסוכר של וולוז'ין ועוף הראייה הטמא | סוד כבוד הבריות | סדרת המידות #6 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/6hfKl1mlanw.mp3",
+   "size": 35523420,
+   "sha256": "15079ffec3020d3de6969ce8708eb2dd4295e59f04ce5827e11bbfe5ffb37cb4",
+   "art": null
+  },
+  {
+   "guid": "youtube:mXWBFGVfAyc",
+   "title": "הקפידה בשמיים על עליית \"רביעי\" והבור שנחפר בטעות | סוד המשטמה בלב | סדרת המידות #9 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/mXWBFGVfAyc.mp3",
+   "size": 36530309,
+   "sha256": "35a646103bc381af7c49ea552e2e995d6359a153c3a05f28f54ab3bd244f96cf",
+   "art": null
+  },
+  {
+   "guid": "youtube:CngSy4TMxks",
+   "title": "הורדת המדים למען השפחה וצו הטיסה של מרן | סוד הנושא בעול | סדרת המידות #10 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/CngSy4TMxks.mp3",
+   "size": 31387201,
+   "sha256": "b5154dd36451b63fc34753c3372adeb9bb075c60a15efb5231faa1617dfcc1d0",
+   "art": null
+  },
+  {
+   "guid": "youtube:tWgeLNdjykk",
+   "title": "למה הבזיונות הם \"ניקוי יבש\" לנשמה? סוד השתיקה מול עלבון | סדרת המידות #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tWgeLNdjykk.mp3",
+   "size": 34930341,
+   "sha256": "e39b5aeba8e7de82518f2f5341d2afa6e1059923751eed64484ca7cf8d49021b",
+   "art": null
+  },
+  {
+   "guid": "youtube:FupE8vKeuxQ",
+   "title": "למה ה' ביקש ממשה רבנו פרגון? הסוד של חלוקת כבוד לכל אדם | סדרת המידות #4 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/FupE8vKeuxQ.mp3",
+   "size": 39611066,
+   "sha256": "79d5ac469b7f4394851c6ee7215acfb0b61c60173ac53e55c3ca058087542d45",
+   "art": null
+  },
+  {
+   "guid": "youtube:FPP2VIqG14E",
+   "title": "האם הגאווה שלכם מסתתרת בתוך החסד? סוד הענווה האמיתית | סדרת המידות #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/FPP2VIqG14E.mp3",
+   "size": 34527528,
+   "sha256": "56b9e8062686ac1159786be8846190a738c5d882f89100b13a972dd517348012",
+   "art": null
+  },
+  {
+   "guid": "youtube:Hw-oT_625u8",
+   "title": "הכתר שעל ראשך | פחד או ביטחון? איך מנצחים את החרדה | סדרת המידות #7 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Hw-oT_625u8.mp3",
+   "size": 44468579,
+   "sha256": "e262e718c061fa1cf6d655b0cc1cb6c0505ce6645ee9c6ae07dcd06ebd5b9404",
+   "art": null
+  },
+  {
+   "guid": "youtube:0EgyGu-63t4",
+   "title": "הכוח לעצור | סוד ההצלחה שמתחיל בשליטה עצמית | סדרת המידות #9 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/0EgyGu-63t4.mp3",
+   "size": 45990145,
+   "sha256": "42dfc493f0da8e06ed4a7d33e501288a106bb3ee7852abc1f57ad3f1770cec58",
+   "art": null
+  },
+  {
+   "guid": "youtube:JCeROZw-mkU",
+   "title": "בשבילך זו אבן, בשבילו זה סלע | סוד הרגישות שקונה עולם הבא | סדרת המידות #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/JCeROZw-mkU.mp3",
+   "size": 43436652,
+   "sha256": "7fe93ed9d3c2b59b374d77a37016144ffae67fa30414d389a180e566263e2131",
+   "art": null
+  },
+  {
+   "guid": "youtube:TlGkanCErV0",
+   "title": "איך אהבת ישראל משנה את גזר הדין בשמיים? | סדרת המידות #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/TlGkanCErV0.mp3",
+   "size": 38285373,
+   "sha256": "32da39868c6c13c3d57fec4b6c39b6ca6d1e7bbea05a7bdaf40cb2904f34f1d4",
+   "art": null
+  },
+  {
+   "guid": "youtube:4KioKGQNek4",
+   "title": "השטר שהציל ממוות והסוד של נהג המשאית | כוחו של חסד | סדרת המידות #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/4KioKGQNek4.mp3",
+   "size": 18842143,
+   "sha256": "7534c4bf109b0a54f208a869592560443e7eabbc749bb38d9d5f0d105410628f",
+   "art": null
+  },
+  {
+   "guid": "youtube:Qxl3cPZ7YGY",
+   "title": "החולצה שהצילה מהשואה | הסוד של \"למען יאריכון ימיך\" | סדרת המידות #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Qxl3cPZ7YGY.mp3",
+   "size": 41108814,
+   "sha256": "66f3efbe62d26bed990a6ec62ebc8872b30d0d75e9dfb26e62aff0f42ea4dfb8",
+   "art": null
+  },
+  {
+   "guid": "youtube:tGSJR6fsQ10",
+   "title": "הקעקוע המסתורי במטוס וגזירת המוות של ה'קצות | סוד איסור ייחוד | סדרת המוסר #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tGSJR6fsQ10.mp3",
+   "size": 8586385,
+   "sha256": "d164664fd1ef4867a306b706e322351a93b4607793c8cf2ea0b88dc29d36cc72",
+   "art": null
+  },
+  {
+   "guid": "youtube:Qg1lnMa_BIE",
+   "title": "למה דוחים את מה שאפשר לעשות היום? סוד הזריזות שפותח שערי שמיים | סדרת המוסר #9 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Qg1lnMa_BIE.mp3",
+   "size": 41089401,
+   "sha256": "ab0c12c90ddbd48b929f6cac8d5f3e853c179a01e779649511413f05fa43c4b2",
+   "art": null
+  },
+  {
+   "guid": "youtube:tPPN4dVQXb4",
+   "title": "אל תבזבז את הכוחות שלך | סדרת המידות #11 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tPPN4dVQXb4.mp3",
+   "size": 39978076,
+   "sha256": "114c488b1b335d1672e0409418d92ba19b862d446998f231b324b832ca052d9a",
+   "art": null
+  },
+  {
+   "guid": "youtube:nZnDCquIxOA",
+   "title": "מה עיכב פרי בטן במשך 20 שנה | עד כמה אנחנו זחוחים בכבוד הזולת? | סדרת המידות #12 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/nZnDCquIxOA.mp3",
+   "size": 42347985,
+   "sha256": "cd92dd10d188fd794fcdbda765191048c04e28937dbc3323d276218c0559882c",
+   "art": null
+  },
+  {
+   "guid": "youtube:7eD2Xouj76s",
+   "title": "האם יש דבר כזה \"יהודי רחוק\"? הסוד של הנשמה היהודית | סדרת המידות #13 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/7eD2Xouj76s.mp3",
+   "size": 39918573,
+   "sha256": "ec200b0377787237f70c907770368f02d34bb7910f13a4eb41f693a55ac7a986",
+   "art": null
+  },
+  {
+   "guid": "youtube:qYcg8e_-sks",
+   "title": "למילים יש כוח | הסוד לחיים מאושרים ולשלום בית אמיתי | סדרת המידות #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/qYcg8e_-sks.mp3",
+   "size": 42453602,
+   "sha256": "57fe654ed26ffbe3f23dd624d2249030ab1b00040a86548b0fafde3c8464a28d",
+   "art": null
+  },
+  {
+   "guid": "youtube:WaugBwKu7Wg",
+   "title": "אתה בטוח שאתה בעל חסד? | סדרת המידות #15 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/WaugBwKu7Wg.mp3",
+   "size": 46084146,
+   "sha256": "1e7269cb00eb5d05c84af791be3db99db2dc1c05bdce516b75ae0ef4a10e8470",
+   "art": null
+  },
+  {
+   "guid": "youtube:Ykc4iNGsHwQ",
+   "title": "כך מושכים שפע משמיים! | סיפורים מופלאים על אמונה וביטחון | סדרת המידות #5 – הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Ykc4iNGsHwQ.mp3",
+   "size": 42648588,
+   "sha256": "dfae2a20492ee38a4a72a247c8e4c3cb354fc628727fce9d47ffa9a3394830a9",
+   "art": null
+  },
+  {
+   "guid": "youtube:0cfQ2oCKCJs",
+   "title": "לפני שתגיב – תחשוב! | סיפורים מדהימים על כוחה של המתינות והסבלנות | סדרת המידות #8 – הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/0cfQ2oCKCJs.mp3",
+   "size": 41782803,
+   "sha256": "2208f78067d9829dcb4462a0742fc46f70fcfcdbbe36fbceac6c5af81021d780",
+   "art": null
+  },
+  {
+   "guid": "youtube:xVyqYixV36U",
+   "title": "למה הכלבים במצרים קיבלו \"משכורת\"? הסוד של שתיקה ופרנסה | על קצה הלשון #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/xVyqYixV36U.mp3",
+   "size": 1556196,
+   "sha256": "1d1eea6eb8cc103601aea153cec64005ebe0ba0b2a245243c9d0703b99227c1c",
+   "art": null
+  },
+  {
+   "guid": "youtube:r6dLUP2PF3M",
+   "title": "הסוד של הכלבים במצרים: שתיקה שווה כסף? | על קצה הלשון #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/r6dLUP2PF3M.mp3",
+   "size": 1556164,
+   "sha256": "6debddd573f82b9967597a7d38d514d818fe1fd36d7532c6bbc5aadd874797de",
+   "art": null
+  },
+  {
+   "guid": "youtube:YA5mkH1d36E",
+   "title": "שתיקה בבית הכנסת: הסוד שקורע גזירות קשות? | על קצה הלשון #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/YA5mkH1d36E.mp3",
+   "size": 2708170,
+   "sha256": "061ad3b3cf08d6cf7e97417e76c226de57df8c6e751bb9224a883d541bf992aa",
+   "art": null
+  },
+  {
+   "guid": "youtube:6PRXQ5aA1S0",
+   "title": "המלכודת של \"לא נעים לי\": מה עושים כשהמציל שלך מדבר לשון הרע? | על קצה הלשון #4 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/6PRXQ5aA1S0.mp3",
+   "size": 1915758,
+   "sha256": "57defabb9f24c8bc3fd40e3f6ab3b63e1217d29f0e4c2dfda11368ffc732a3b2",
+   "art": null
+  },
+  {
+   "guid": "youtube:kjZrHMrjwGQ",
+   "title": "למה התפילות שלנו נתקלות ב\"חומה של ברזל\"? המפתח לגאולה | על קצה הלשון #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/kjZrHMrjwGQ.mp3",
+   "size": 1478767,
+   "sha256": "7120f76d63fade462341829eeacab9b86ad1685da493251062d2c150f2560930",
+   "art": null
+  },
+  {
+   "guid": "youtube:q69l1-v021Y",
+   "title": "\"כמו חמותי\" | המלכודת שבין המנה העיקרית ללשון הרע | על קצה הלשון #6 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/q69l1-v021Y.mp3",
+   "size": 1641136,
+   "sha256": "56c35d76792b51a07a1dbd2461d3453008b011da920b10c0a5a94740f97fda66",
+   "art": null
+  },
+  {
+   "guid": "youtube:3oKqXh108VE",
+   "title": "כשנער הבר-מצווה בכה | איפה עובר הגבול בין שתיקה לנקמה? | על קצה הלשון #7 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/3oKqXh108VE.mp3",
+   "size": 2175925,
+   "sha256": "e69cc2fb460c4dc730a56da65eecd950da4168bd31cc1cbe49cec3870c1962d4",
+   "art": null
+  },
+  {
+   "guid": "youtube:088EsXunJCo",
+   "title": "הנחש שהקיש בטבריה והמשפט שקרע את גזר הדין | על קצה הלשון #8 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/088EsXunJCo.mp3",
+   "size": 2819765,
+   "sha256": "53a22d1f24f83eb4ddf870cf4be12cf97bf807a76f1d13d61d460a51eb5d46f4",
+   "art": null
+  },
+  {
+   "guid": "youtube:zekZ6wZgtmw",
+   "title": "למה יוסף הצדיק נענש על \"לשון הרע לתועלת\"? | על קצה הלשון #9 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/zekZ6wZgtmw.mp3",
+   "size": 3376800,
+   "sha256": "ee490df53c200f540b030c3d158af8b5cabd9865ee507e9248167171e122b595",
+   "art": null
+  },
+  {
+   "guid": "youtube:pPgAQgifbs4",
+   "title": "העורך דין שיציל אתכם בשמיים | סוד הישועות של שמירת הלשון | על קצה הלשון #10 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/pPgAQgifbs4.mp3",
+   "size": 2878730,
+   "sha256": "18f5643d2516210d672a8ef864209dbc93dc0c0436a2c2cd915caabc31eec905",
+   "art": null
+  },
+  {
+   "guid": "youtube:kvrEVOtpClQ",
+   "title": "האם המקלדת שלך היא כלי רצח? הכוח הקטלני של הדיבור בעידן הדיגיטלי | על קצה הלשון #11 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/kvrEVOtpClQ.mp3",
+   "size": 2431426,
+   "sha256": "75bfc6558ffea958ba248d35705d6d1723fe07d3ac43ea0e00a420ba1bb0e314",
+   "art": null
+  },
+  {
+   "guid": "youtube:ISxgSWv1Nsk",
+   "title": "רגע לפני הניתוח - המסמר נעלם! | על קצה הלשון #12 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/ISxgSWv1Nsk.mp3",
+   "size": 2708776,
+   "sha256": "5e9e7c0b8de153bd9a0941cd2035366ef07fe0cac08bbf866d340f239a7ad403",
+   "art": null
+  },
+  {
+   "guid": "youtube:DcBGwOCh0Go",
+   "title": "\"הבן שלי עושה טרור\" | מה מותר (ואסור) לספר בשיחת חברות? | על קצה הלשון #13 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/DcBGwOCh0Go.mp3",
+   "size": 1362164,
+   "sha256": "44568ff268cf3f3616a9d81311a4b82a39fec79283ee1449487210a06c5a8fe2",
+   "art": null
+  },
+  {
+   "guid": "youtube:nmJkSfSkgro",
+   "title": "המצווה שתציל לכם את החיים: איך להחזיק את כל ה\"עץ\" בענף אחד? | על קצה הלשון #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/nmJkSfSkgro.mp3",
+   "size": 1893502,
+   "sha256": "4f0d4bb8e2e35a29f3ff464349f48e4a4f6847491e0ead8db1a6d53593dbcc98",
+   "art": null
+  },
+  {
+   "guid": "youtube:vKSRiUt_6AE",
+   "title": "תראה ולא תאכל | הסכנה שבדיבור רע על עם ישראל | על קצה הלשון #15 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/vKSRiUt_6AE.mp3",
+   "size": 2363990,
+   "sha256": "c2c12cf506c2ee8c1dd54fdc78a47f00b0929b9bd529a0b6655928d99784b90c",
+   "art": null
+  },
+  {
+   "guid": "youtube:VzbKRkm6wYY",
+   "title": "אמרת הכל בלי להגיד מילה | מהי רכילות בעורמה? | על קצה הלשון #16 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/VzbKRkm6wYY.mp3",
+   "size": 1832973,
+   "sha256": "eb036eebf0648198bee62cf0ef98f0fcbae9f2b04abe901e28cf9aef79241f61",
+   "art": null
+  },
+  {
+   "guid": "youtube:HJMYB7xxlso",
+   "title": "\"ההוא עם הגרביים על המכנס\" | האם תיאור תמים הוא בעצם לשון הרע? | על קצה הלשון #17 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/HJMYB7xxlso.mp3",
+   "size": 1290080,
+   "sha256": "9e1fb2f377f3126ec610e8fc8eecd3affbf1c638e942f7a1609ed4ae2d4f5f69",
+   "art": null
+  },
+  {
+   "guid": "youtube:rnmoOdkcJ-A",
+   "title": "איך לגרום לתפילה שלך להתקבל מיד? הסוד של ה\"פה הנקי\" | על קצה הלשון #18 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/rnmoOdkcJ-A.mp3",
+   "size": 1914489,
+   "sha256": "b41c4599bed2c8177774759fe4ac7a0c178cb12732baeeb9260b239186a6267e",
+   "art": null
+  },
+  {
+   "guid": "youtube:5M2YvXjaqaM",
+   "title": "למה הנכד של משה רבנו הפך לכומר? כוחה המצמרר של מילה | על קצה הלשון #19 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/5M2YvXjaqaM.mp3",
+   "size": 2230466,
+   "sha256": "830f6ae4cc7d28ef720235210191de98294843a7f68d176257685c18499e9a01",
+   "art": null
+  },
+  {
+   "guid": "youtube:n_szs2t-pDQ",
+   "title": "האם התמונה משקרת? שפיטת הזולת בעידן הסרטונים | על קצה הלשון #20 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/n_szs2t-pDQ.mp3",
+   "size": 1696613,
+   "sha256": "2b04ac8cc04b9dbdc8f3e94dbde8b0bdcdb0c194bda01b685266c8021aee0d50",
+   "art": null
+  },
+  {
+   "guid": "youtube:Grlnnq-gOb8",
+   "title": "המוות המסתורי של האדם שזילזל בבנות לוט | עדותו של הרב פיינשטיין | על קצה הלשון #21 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Grlnnq-gOb8.mp3",
+   "size": 2774359,
+   "sha256": "e97c7cf2c2e76e27fe10e52aaaa74c36e85892afa346c3b274089e3d5c2128d8",
+   "art": null
+  },
+  {
+   "guid": "youtube:1SI_CEVU47k",
+   "title": "המבחן שחשף את האמת | איך הכעס הופך אותנו למדברי לשון הרע? | על קצה הלשון #22 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/1SI_CEVU47k.mp3",
+   "size": 2047725,
+   "sha256": "1388736dbf3be11cf8ee2e42ff7c8835a0bc303a1cb3e380a5a9bcdef1908be7",
+   "art": null
+  },
+  {
+   "guid": "youtube:B_wKmqeDsps",
+   "title": "הטריק של היצר הרע | למה נדמה לנו ש\"הכל אסור\"? | על קצה הלשון #23 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/B_wKmqeDsps.mp3",
+   "size": 2224184,
+   "sha256": "5f1500664b5d04fea85e1322999ac6506556f81892f92c34db1d5b3eddeb6f74",
+   "art": null
+  },
+  {
+   "guid": "youtube:xeKkkOshNgE",
+   "title": "הוא בדיוק הציל אתכם, מותר לכם לשתוק כשהוא מדבר לשון הרע? | על קצה הלשון #24 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/xeKkkOshNgE.mp3",
+   "size": 1915753,
+   "sha256": "3620e882e9430288e615c4b68b2fe6f172e2d35680bccb108d0fa7af98b0614e",
+   "art": null
+  },
+  {
+   "guid": "youtube:T2RahYgQBUA",
+   "title": "העצה של הגאון מווילנה לתיקון הנפש | השתיקה שווה יותר מכל התעניות | על קצה הלשון #25 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/T2RahYgQBUA.mp3",
+   "size": 2419827,
+   "sha256": "5742d18979fc133bef8b85a52091105bc709c8517784a36e8b58cc2bed7d2d0f",
+   "art": null
+  },
+  {
+   "guid": "youtube:ISz5Qyd9BAg",
+   "title": "החבר רוצה להשכיר דירה לנוכל - האם מותר לכם להזהיר אותו? | על קצה הלשון #26 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/ISz5Qyd9BAg.mp3",
+   "size": 2018568,
+   "sha256": "4fadd394d33f4d88368128f842182c15622e21ff839911fbab3b143f4261fc06",
+   "art": null
+  },
+  {
+   "guid": "youtube:gXWg_W7ibyQ",
+   "title": "מלכודת הגאווה של המרגלים | למה אנחנו מרגישים יותר צדיקים מאחרים? | על קצה הלשון #27 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/gXWg_W7ibyQ.mp3",
+   "size": 2212937,
+   "sha256": "69048b7d085dd7598676ccac81fb0ee8d444ad6ce492a31ce137331245503c56",
+   "art": null
+  },
+  {
+   "guid": "youtube:kmUVgY0jEAw",
+   "title": "הדיבור שעולה ביוקר | למה לשון הרע על בני תורה מביא מגפה? | על קצה הלשון #28 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/kmUVgY0jEAw.mp3",
+   "size": 3265238,
+   "sha256": "3e011a1b6a80133684c79507b6a5b002b1e03bd2870769db3a3ee9c99ea7b6ba",
+   "art": null
+  },
+  {
+   "guid": "youtube:EfWkEa36cbs",
+   "title": "מה מחזיק אותנו בגלות ואיך נשבור את חומת הברזל? | על קצה הלשון #29 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/EfWkEa36cbs.mp3",
+   "size": 1478756,
+   "sha256": "7fa35778c43332eaa210b2a84767caefa0a59ec7403a9f09614b09b6efed4168",
+   "art": null
+  },
+  {
+   "guid": "youtube:GSXvd3Y8QIg",
+   "title": "המלכודת של \"השכן המציק\" | איך פותרים בעיה משותפת בלי להיכשל | על קצה הלשון #30 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/GSXvd3Y8QIg.mp3",
+   "size": 1364366,
+   "sha256": "297186dd4fa2c183ced63e2557a7f68f0d553ea4734aaed8f850eb3344f40e17",
+   "art": null
+  },
+  {
+   "guid": "youtube:FKyeFlCBI2M",
+   "title": "למה ה' מוכן למחוק את שמו? הסוד הגדול של השכנת שלום בבית | על קצה הלשון #31 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/FKyeFlCBI2M.mp3",
+   "size": 2076247,
+   "sha256": "2a894029577d3c065ea4919a05579d6723133e2ae7b194740148727aa8647b21",
+   "art": null
+  },
+  {
+   "guid": "youtube:RF6PnpDoGfE",
+   "title": "הפרגית המוגשת בכלי המטונף וההבל שמשאיר את העולם בחיים | כוח הדיבור | על קצה הלשון #32  הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/RF6PnpDoGfE.mp3",
+   "size": 1914517,
+   "sha256": "777bc01240b2b4665a8a62235dc6687b45b2fd965e877f2f2ed33f94a3dd99f9",
+   "art": null
+  },
+  {
+   "guid": "youtube:7YolT-7spMQ",
+   "title": "הענף שיחזיק את כל העץ | המצווה שאסור לוותר עליה | על קצה הלשון #33  - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/7YolT-7spMQ.mp3",
+   "size": 1893480,
+   "sha256": "8a12c4303696525968dc3e90092b977f073b891993845bf36f1aa0cab14d8cdd",
+   "art": null
+  },
+  {
+   "guid": "youtube:hhtqqhGhiuE",
+   "title": "לשון הרע בתקופת בחירות | בין שכנוע להכפשה | על קצה הלשון #34 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/hhtqqhGhiuE.mp3",
+   "size": 1375301,
+   "sha256": "1db2311c545a6cee33765f0123a96df900e1f8bedd1989ec35508f7a957f04be",
+   "art": null
+  },
+  {
+   "guid": "youtube:UDMlMcWuY2c",
+   "title": "העבירה החמורה בתורה שכולנו נופלים בה? | על קצה הלשון #35 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/UDMlMcWuY2c.mp3",
+   "size": 1481873,
+   "sha256": "1c73dc6afdd18fc8066a52d42704edec62f81c016daf291a4d7a18f45a86737e",
+   "art": null
+  },
+  {
+   "guid": "youtube:-yY-Qf7_Btw",
+   "title": "האם מכתב או הודעה אחת יכולים להרוג? הכוח ההרסני של המילים | על קצה הלשון #36 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/-yY-Qf7_Btw.mp3",
+   "size": 2431412,
+   "sha256": "564e7b31d8efc181d05bc3e8de3cca183c6d2eb4cd4204dde5eac507898d7312",
+   "art": null
+  },
+  {
+   "guid": "youtube:ox3yxBffJNg",
+   "title": "איך זוכים לראות את הגאולה? הסוד ההיסטורי של נבואת אלישע | על קצה הלשון #36 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/ox3yxBffJNg.mp3",
+   "size": 1207310,
+   "sha256": "89e2a07cfb41ba3145012ea29cdcfb4c376b0d8ba693c8e6cd12a7e92c1c25d6",
+   "art": null
+  },
+  {
+   "guid": "youtube:pqUcTr2Corw",
+   "title": "האם מותר לספר לחברות על הילד, ומה הדין בקייטרינג כושל? | על קצה הלשון #37 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/pqUcTr2Corw.mp3",
+   "size": 1362162,
+   "sha256": "371d837bc5e674246116b2a0067d8c219219456dc41224e648bfa1ba9831d71a",
+   "art": null
+  },
+  {
+   "guid": "youtube:7t94MsD0ix8",
+   "title": "איך לבנות את בית המקדש ב-10 שניות של שתיקה? | על קצה הלשון #37 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/7t94MsD0ix8.mp3",
+   "size": 1673415,
+   "sha256": "22b83ecbc4d15b8451983e0651975986a7b88e6935010a84ebebbfed5c46f703",
+   "art": null
+  },
+  {
+   "guid": "youtube:92Ab3onHh7s",
+   "title": "האם מותר לאפיין אדם לפי המראה או המוזרויות שלו? הסכנה שבדרך רמז | על קצה הלשון #38 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/92Ab3onHh7s.mp3",
+   "size": 1290082,
+   "sha256": "143a9f99d2cc5cb7654ed2a5667a3c1f3d01bb06bbcb99e80c6d49c593cc111d",
+   "art": null
+  },
+  {
+   "guid": "youtube:J3pJcG2E4bQ",
+   "title": "המחמאה התמימה שעלולה להחריב בית בישראל! | על קצה הלשון #38 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/J3pJcG2E4bQ.mp3",
+   "size": 1295049,
+   "sha256": "b832098ca6de3630a57cb6f65fd59edc184191493eff9fcaa6472718a830ae56",
+   "art": null
+  },
+  {
+   "guid": "youtube:fyzUmT6QiEc",
+   "title": "ג'וקים בחדר ואוכל מזעזע | איך לא לאבד את העולם הבא בגלל צימר? | על קצה הלשון #39 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/fyzUmT6QiEc.mp3",
+   "size": 970652,
+   "sha256": "12d67514251f77d8a4b546203d548c372c66f248ed3ddf03a01d8829edffa038",
+   "art": null
+  },
+  {
+   "guid": "youtube:8i5XAVZFR2A",
+   "title": "למה הגיסה לא שוטפת כלים? | לא נעים לכם? זה עדיין לשון הרע! | על קצה הלשון #40 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/8i5XAVZFR2A.mp3",
+   "size": 1967792,
+   "sha256": "bb31e972f241356453ef4850c14446be02a69f30ee959e93ac98367d48b32647",
+   "art": null
+  },
+  {
+   "guid": "youtube:NGpGequHUUo",
+   "title": "מדברים על רמאים? | מתי לשון הרע לתועלת הופך לעבירה? | על קצה הלשון #40 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/NGpGequHUUo.mp3",
+   "size": 1563403,
+   "sha256": "24d8041247bb679f92d4bd8beda0d60179b882f60fbb6a177ec8fd16378e96a7",
+   "art": null
+  },
+  {
+   "guid": "youtube:r7WYzvxZwZw",
+   "title": "האם מותר לספר בבית על שכן שבנה בלי היתר? | על קצה הלשון #41 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/r7WYzvxZwZw.mp3",
+   "size": 1173112,
+   "sha256": "65d0278e295c24e7478b799f7ecfac0b58c64b73b6a1ac365eb439cc30eed67c",
+   "art": null
+  },
+  {
+   "guid": "youtube:k0xQQwDAzYs",
+   "title": "איך להינצל ממלכודת הדבש של היצר הרע? | על קצה הלשון #42 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/k0xQQwDAzYs.mp3",
+   "size": 2109437,
+   "sha256": "2809063c0f72ddbec2d5ab57f0d67e29055b4c6076ff56a68f7e581fa8d8970d",
+   "art": null
+  },
+  {
+   "guid": "youtube:6fuL5qZjcaU",
+   "title": "למה כדאי לשתוק ביום כיפור? 🤫 | כוחה העצום של שתיקה טהורה | על קצה הלשון #44 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/6fuL5qZjcaU.mp3",
+   "size": 2628897,
+   "sha256": "4cb98a70d00c67bf7794dc3aa4f5dd5daa39facccd0fcfbc0043cede98c28198",
+   "art": null
+  },
+  {
+   "guid": "youtube:OMPuG6G1Trw",
+   "title": "רק 10 מילים ביום! | החשבון שלא חשבתם עליו | על קצה הלשון #45 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/OMPuG6G1Trw.mp3",
+   "size": 1899109,
+   "sha256": "b35e645d80246c61cd54debbdcf359d6997b15481489907bb695c4cb13febd89",
+   "art": null
+  },
+  {
+   "guid": "youtube:JB3BWVqco3Q",
+   "title": "הסכין הייתה בפה של הילד! מה הציל אותו? | על קצה הלשון #46 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/JB3BWVqco3Q.mp3",
+   "size": 1627325,
+   "sha256": "4ca22439cdd9aa7a218d93986dffe67145c00e535226202e63660c1ab20db918",
+   "art": null
+  },
+  {
+   "guid": "youtube:ycxUBIsb8oI",
+   "title": "המורה השפיל אותו מול כולם! | צפו! | על קצה הלשון #47 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/ycxUBIsb8oI.mp3",
+   "size": 2217578,
+   "sha256": "b6d9a79e487a539dfc16d71de0e4c652aab08506f5968d09f22d4540844b767b",
+   "art": null
+  },
+  {
+   "guid": "youtube:zhIQ1tmZsXU",
+   "title": "המלך הרשע שזכה בענק! | על קצה הלשון #48 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/zhIQ1tmZsXU.mp3",
+   "size": 1984330,
+   "sha256": "950451d435f6d2e2b616884544f832491ac07fe61733fd8ce243864480dd36d5",
+   "art": null
+  },
+  {
+   "guid": "youtube:-OXA8hly95c",
+   "title": "משפט אחד שהביא לחורבן! | על קצה הלשון #49 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/-OXA8hly95c.mp3",
+   "size": 1437330,
+   "sha256": "57b1cb0dd67971bc4126d7f2c359678a0147488f7cc5752c0405eb42931d6b3e",
+   "art": null
+  },
+  {
+   "guid": "youtube:CjhAHTIc0sg",
+   "title": "האם מותר לספר הכל לשדכן? | על קצה הלשון #50 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/CjhAHTIc0sg.mp3",
+   "size": 1865533,
+   "sha256": "ceed379d7007d71e7b541cb59e59d1be1fd980e455ea29faa5f7de15d43dc535",
+   "art": null
+  },
+  {
+   "guid": "youtube:Kei7_4VgaJE",
+   "title": "הצ'ופצ'יק של ה-ד' | למה \"כמעט מושלם\" זה לא מספיק? | פרשת זכור - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Kei7_4VgaJE.mp3",
+   "size": 36558166,
+   "sha256": "669e03e161778d3c40082f19d401946cdfbcc79ea50aa62c823734376c2229dd",
+   "art": null
+  },
+  {
+   "guid": "youtube:-toMbhqTUK4",
+   "title": "תוספת שבת | 10 דקות שישנו לכם את החיים | פרשת יתרו - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/-toMbhqTUK4.mp3",
+   "size": 37482879,
+   "sha256": "f5a92f7d97cd25f1ebf92c612a90e28c08d2b3d88473244bbdbaf566d45b461c",
+   "art": null
+  },
+  {
+   "guid": "youtube:iAfuzaIQdpQ",
+   "title": "נתת שקל בחוסר חשק? כך תהפוך צדקה קטנה לברכה עצומה | פרשת ראה - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/iAfuzaIQdpQ.mp3",
+   "size": 41684956,
+   "sha256": "daaf784fe11a4a7e53d917430261b67eb1f01a46a725e6ce1e7f96f5283eae12",
+   "art": null
+  },
+  {
+   "guid": "youtube:DQuetFggX80",
+   "title": "הארס השקט של יצר הרע | מצוות שאדם דש בעקביו | פרשת עקב התשפ\"ו  - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/DQuetFggX80.mp3",
+   "size": 23475523,
+   "sha256": "75004741c1769db25967619b2ba23a255e214bc0af49af42b6b5040d84e4a1f4",
+   "art": null
+  },
+  {
+   "guid": "youtube:JD6MMxFCIKg",
+   "title": "גן עדן או גיהנום? הכל תלוי במבט שלך | פרשת חיי שרה #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/JD6MMxFCIKg.mp3",
+   "size": 41721618,
+   "sha256": "5c84bcc7338b5ae490adb774bf581f9657ac0b304d512f56f4ae47c9ac283165",
+   "art": null
+  },
+  {
+   "guid": "youtube:hbPmRB8sDpE",
+   "title": "מי באמת נמצא בתוך האישון שלך? הסוד למבט שישנה לכם את המידות | קצרצרים #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/hbPmRB8sDpE.mp3",
+   "size": 706067,
+   "sha256": "a982901dfd51304a59944d80bdef9309012568ac6e51a855d56cf483f3431d9f",
+   "art": null
+  },
+  {
+   "guid": "youtube:JR7ybiP25gM",
+   "title": "העגלון שברח עם הכסף | הלקח המדהים של החפץ חיים על פגיעה בזולת | קצרצרים #4 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/JR7ybiP25gM.mp3",
+   "size": 1226430,
+   "sha256": "f0693d63f140190065728416cd9591466f9f4d2b776546344fb41b6c8532e6f5",
+   "art": null
+  },
+  {
+   "guid": "youtube:cLHF75nde2I",
+   "title": "הסוד שהסתיר גדול הדור על המדרגות | מה גורם לצדיקים לבכות בשמחות? | קצרצרים #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/cLHF75nde2I.mp3",
+   "size": 2188160,
+   "sha256": "5e7efea6dc7958405a813cb5bf0daec6d1aea0d128aaaaf197a15f108ceecbaa",
+   "art": null
+  },
+  {
+   "guid": "youtube:FMLlo9y1Bhc",
+   "title": "רק יום אחד! | כשחכם בן ציון אבא שאול גילה מה הבחור הצעיר באמת רוצה | קצרצרים #6 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/FMLlo9y1Bhc.mp3",
+   "size": 1962153,
+   "sha256": "e4d1d85f33012d477d827ce8926956b60fd12042b2e4073d0fcfb3c0cdc94cde",
+   "art": null
+  },
+  {
+   "guid": "youtube:tNkQQVrFByw",
+   "title": "בשבילך זו סתם בדיחה, בשבילו זה סלע ענק | המחיר הכבד של הלצנות | קצרצרים #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tNkQQVrFByw.mp3",
+   "size": 1870296,
+   "sha256": "474e0bbed9522d9ac121055e452f2100c97aa8d85c095f3399d0b801c4cb1f0e",
+   "art": null
+  },
+  {
+   "guid": "youtube:sJMM7SnAJFw",
+   "title": "מי הרבי של הגנבים? | קצרצרים #9 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/sJMM7SnAJFw.mp3",
+   "size": 3566393,
+   "sha256": "362bd6b1cea340b16d9a2139f014c2ea7a25c66ab5356b33e2bb2359e5907f12",
+   "art": null
+  },
+  {
+   "guid": "youtube:8Y8C7Q0pArM",
+   "title": "המלכודת שחיכתה לרב אליהו ברמת אביב - והתשובה שהשתיקה את כולם! | קצרצרים #12 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/8Y8C7Q0pArM.mp3",
+   "size": 4878978,
+   "sha256": "647e0b9c0a83e372d5817273c91adc5bd404ca04578859aa3da70e5106bf745f",
+   "art": null
+  },
+  {
+   "guid": "youtube:1ogLVlxKSjs",
+   "title": "בעיטה שהפכה לברכה | החסד הנסתר של מרן הרב עובדיה יוסף | קצרצרים #10 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/1ogLVlxKSjs.mp3",
+   "size": 2132970,
+   "sha256": "fe54dbcaa679232ded87b4d4ba33adfe9b500d6f262fee7e94bb99ed3d448dae",
+   "art": null
+  },
+  {
+   "guid": "youtube:OX_ISxOMBWg",
+   "title": "הסיפור המצמרר מהשואה ששינה את חוקי הטבע | קצרצרים #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/OX_ISxOMBWg.mp3",
+   "size": 1949247,
+   "sha256": "795bee2be3af027959d51771c66b3f39971330318935831bbaa038d65f3b8e2c",
+   "art": null
+  },
+  {
+   "guid": "youtube:h-36JXIdZHs",
+   "title": "מה באמת רואים בבית דין של מעלה? עדות מצמררת ממוות קליני | קצרצרים #13 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/h-36JXIdZHs.mp3",
+   "size": 1600390,
+   "sha256": "ec57599a8679d42deb63489377baa95b36db91fe11db09b226ed8ea11782d7bb",
+   "art": null
+  },
+  {
+   "guid": "youtube:gUn5k9ElD4c",
+   "title": "מה שווה יותר מלימוד תורה? הגילוי המטלטל מבית דין של מעלה | קצרצרים #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/gUn5k9ElD4c.mp3",
+   "size": 3043919,
+   "sha256": "57355fdcdf4f8fd9d40c7e1a806f8a71491b0bc02e19e33ff7121809ec0d5ded",
+   "art": null
+  },
+  {
+   "guid": "youtube:yCeEt5YlDuc",
+   "title": "ברכת החמה | איך להפוך כל מצווה לרגע האחרון? | קצרצרים #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/yCeEt5YlDuc.mp3",
+   "size": 999130,
+   "sha256": "9dabf549d02215b738f3283e23ab5a8351727d9bb1a6186140b81d8029c06d4b",
+   "art": null
+  },
+  {
+   "guid": "youtube:GHOgTbKd9XQ",
+   "title": "הכאב המצמרר של האסיר | איך רבי אריה לוין החזיר בתשובה בלי לומר מילה? | קצרצרים #13 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/GHOgTbKd9XQ.mp3",
+   "size": 1282558,
+   "sha256": "08e659a55a00f039dfbc67f8ccc140626cdc8d08e9be4d4028f2d9384efdfdce",
+   "art": null
+  },
+  {
+   "guid": "youtube:-B1fJdH6hck",
+   "title": "רגע לפני הקבורה הוא התעורר | הסיפור המטלטל שישנה לכם את הדיבור לתמיד! | קצרצרים #15 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/-B1fJdH6hck.mp3",
+   "size": 5237604,
+   "sha256": "f82cf8d8506ce59364565d4440544fe27737c9b9e14cde84276e87436cdf4989",
+   "art": null
+  },
+  {
+   "guid": "youtube:e6_G2OXTCgU",
+   "title": "כולם צחקו על החלום שלו — ואז הוא חזר בתור ראש העיר | קצרצרים #20 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/e6_G2OXTCgU.mp3",
+   "size": 7280759,
+   "sha256": "fd8a73f1081aa30a76f7b25d782c2b728f8d26e06730764f6bc15ce8832b7eaa",
+   "art": null
+  },
+  {
+   "guid": "youtube:PL-nrXV9LCk",
+   "title": "החיזיון המדהים של הרב פתיה | זה מה שתשובה אחת עשתה בשמים | קצרצרים #15 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/PL-nrXV9LCk.mp3",
+   "size": 3389049,
+   "sha256": "e3adb8cc228bc01c1f45d4051d3f258b815df7909893889b01afe5bc1339ac63",
+   "art": null
+  },
+  {
+   "guid": "youtube:NeW2e5599ms",
+   "title": "\"שיבוא כל שבת\" | שיטת המופת של הרב אליהו להחזרת הבן | קצרצרים #11 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/NeW2e5599ms.mp3",
+   "size": 4081806,
+   "sha256": "779a59f626f6321c2a18cad242f47a2b9e5cf51b5c197eaf8334644a1096a1cf",
+   "art": null
+  },
+  {
+   "guid": "youtube:w8KjQlclxgo",
+   "title": "למה השטן משתמש דווקא בנשק הזה כדי להפיל אותך? | קצרצרים #12 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/w8KjQlclxgo.mp3",
+   "size": 1913213,
+   "sha256": "1968dbc532236a15fd600d45595758c777a83b1dfcba3e46cba0619b88a258e6",
+   "art": null
+  },
+  {
+   "guid": "youtube:_HH8ofR0GdY",
+   "title": "גם אז תחבק אותו? מה עושים כשהילד הולך נגד הדרך של הבית? | קצרצרים #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/_HH8ofR0GdY.mp3",
+   "size": 1169683,
+   "sha256": "87d4ff29fdc63e2faa1ca38f704b23a6aae07f5d57f837b20b708718026499c5",
+   "art": null
+  },
+  {
+   "guid": "youtube:A0Xe7cXAGIE",
+   "title": "שרו עד הרגע האחרון | הסיפור המצמרר מהגרדום | קצרצרים #15 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/A0Xe7cXAGIE.mp3",
+   "size": 3375228,
+   "sha256": "876b0d236bc6086b639b736c9279efccbf7982e9198aa1ac4ed917fa1c13f757",
+   "art": null
+  },
+  {
+   "guid": "youtube:x8FCf-4aVT8",
+   "title": "המפקדים סירבו לתת לי סוכה! | הסיפור שהסעיר את הבסיס | חובת שמיעה! | קצרצרים #19 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/x8FCf-4aVT8.mp3",
+   "size": 5443858,
+   "sha256": "702499eb82595ebdfd0256b42e7b7e0a347541905394c5d66edef62afd802bd1",
+   "art": null
+  },
+  {
+   "guid": "youtube:hebhc2DstRI",
+   "title": "ניצוץ יהודי בתוך הסוכה | סיפור חג מטלטל | קצרצרים #17 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/hebhc2DstRI.mp3",
+   "size": 2448606,
+   "sha256": "9120cf80be2c468abd75d9445ba8caaae80ee49bee3b504ccff9fefca0347013",
+   "art": null
+  },
+  {
+   "guid": "youtube:Z7NKaLvnu38",
+   "title": "אל תהיה מהמקטרגים | תחפש את הטוב בעם ישראל | קצרצרים #16 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Z7NKaLvnu38.mp3",
+   "size": 1188152,
+   "sha256": "856bab64b377d1fcae71d76ee5e6e98b5f41d38c2868089b55e9371b93da3e6f",
+   "art": null
+  },
+  {
+   "guid": "youtube:-eGQ6PrSb30",
+   "title": "30 שנה היא לא דיברה עם אבא שלה | סיפור מטלטל |  קצרצרים #20 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/-eGQ6PrSb30.mp3",
+   "size": 3111293,
+   "sha256": "408a73a87b4abc27ba18cc8eb57916eb8b972edc62e86617d8a85d9c820387e2",
+   "art": null
+  },
+  {
+   "guid": "youtube:OlBlx05VRyM",
+   "title": "תוצאות הבחירות כבר נקבעו בשמיים?!  |  קצרצרים #21 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/OlBlx05VRyM.mp3",
+   "size": 789092,
+   "sha256": "af0daa9ed49f467cc184339d32b43113b5626d5455721898444a7671272f9f86",
+   "art": null
+  },
+  {
+   "guid": "youtube:2fSrg9YrvmI",
+   "title": "את המילים האלה תתחרט שאמרת! | הטעות שהורסת משפחות | קצרצרים #28 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/2fSrg9YrvmI.mp3",
+   "size": 10472816,
+   "sha256": "baacab6b8d01f77c3bd9b894f9c94ec1a1e6709e70e31066fa2c2cb7dd9cb776",
+   "art": null
+  },
+  {
+   "guid": "youtube:W4pS-Tdg5Eo",
+   "title": "הוא עצר באמצע הבריחה! | הסוד המפתיע של גדולי ישראל | קצרצרים #27 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/W4pS-Tdg5Eo.mp3",
+   "size": 10322353,
+   "sha256": "ac94347fd87d8f0fc39cef0599831f610abfadf091bab463d3d665253ccaeb77",
+   "art": null
+  },
+  {
+   "guid": "youtube:9ZZQ8iouQUA",
+   "title": "הוא הפסיד ברגע האחרון! | הסיפור המטלטל של החכם צבי | קצרצרים #26 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/9ZZQ8iouQUA.mp3",
+   "size": 5019391,
+   "sha256": "e1348a698379b331c8784f688ce970072777adaeefc6ab08b33b670e188fbc57",
+   "art": null
+  },
+  {
+   "guid": "youtube:IeEp1FJMfhI",
+   "title": "הגאון מווילנה חשף את הסוד! | למה אסור לקבל החלטות בלחץ? | קצרצרים #25 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/IeEp1FJMfhI.mp3",
+   "size": 3935110,
+   "sha256": "99ce3edd57c6a445d027e13aa825dc931fd4b73da6d2c86809a9f111f6179129",
+   "art": null
+  },
+  {
+   "guid": "youtube:CHzsnQfkgk8",
+   "title": "כך עצרו את היצר! | הסוד המפתיע של העופרת | קצרצרים #23 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/CHzsnQfkgk8.mp3",
+   "size": 2451743,
+   "sha256": "c9fe343d411ee5a0b3bdc51ca1b041e5b5dd9f8aa4909c48f4342234349e716b",
+   "art": null
+  },
+  {
+   "guid": "youtube:81gb_t0sT4Y",
+   "title": "היהלומים במחסן הסודי | מבחן האמונה של השבת | שיעור לילדים #1 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/81gb_t0sT4Y.mp3",
+   "size": 20288162,
+   "sha256": "e94fc89b0bdf808668b9d0365a7251c82d4610674b863c7ad204d34114d50322",
+   "art": null
+  },
+  {
+   "guid": "youtube:JqOUF3icht4",
+   "title": "למה כדאי לרוץ כשאימא קוראת? סוד מצוות כיבוד הורים | שיעור לילדים #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/JqOUF3icht4.mp3",
+   "size": 20065300,
+   "sha256": "6685fdd4b73ab291a827b1002c96a2203eaf1af8de42b76fe14f01bf45843eed",
+   "art": null
+  },
+  {
+   "guid": "youtube:fV2FWTVjbw0",
+   "title": "החרב שהפכה לנס | איך לימוד תורה מציל מחיצים וטילים? | שיעור לילדים #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/fV2FWTVjbw0.mp3",
+   "size": 14776762,
+   "sha256": "a91d99711076b4e962fa9f5e03cb5f09ef0b8d33a71a7e3c6afa0f633553cc9a",
+   "art": null
+  },
+  {
+   "guid": "youtube:zXPEdpEMQd0",
+   "title": "הרוח שגורשה מגן עדן | סוד מידת האמת | שיעור לילדים #4 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/zXPEdpEMQd0.mp3",
+   "size": 14366085,
+   "sha256": "5e7e51235a7a5d4a365e54088881177a4ed727edcdb8cb43b39dd4308c4e4eba",
+   "art": null
+  },
+  {
+   "guid": "youtube:xgqZzEnJ0Tg",
+   "title": "הסוד של מד-הצעדים מהשמיים | כמה שווה הצעד שלך? | שיעור לילדים #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/xgqZzEnJ0Tg.mp3",
+   "size": 16500833,
+   "sha256": "6e145911e14a625fe17dda7349955e5b208c2ff8d846be767b8c91cc07a65e06",
+   "art": null
+  },
+  {
+   "guid": "youtube:S47au0P8wY8",
+   "title": "הסוד של חנה | איך תפילה בלב מביאה ניסים? | שיעור לילדים #6 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/S47au0P8wY8.mp3",
+   "size": 9748377,
+   "sha256": "29ae0fc819a1c44f04fefe2cb0e28625289909738a79f74b48410087142a7e5f",
+   "art": null
+  },
+  {
+   "guid": "youtube:rzY-MbOOwhU",
+   "title": "הבורג הקטן שהחריב ארמון | מה מילה אחת עושה בשמיים? | שיעור לילדים #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/rzY-MbOOwhU.mp3",
+   "size": 17563816,
+   "sha256": "a58d71508cda53e89612c892013f0957bad47fd3a8d61f71ac5d4b52bcf86ad8",
+   "art": null
+  },
+  {
+   "guid": "youtube:fDij9mZZwBU",
+   "title": "החמור עם העציץ והמים האחרונים בכלא | איך הופכים לרבי עקיבא? | שיעור לילדים #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/fDij9mZZwBU.mp3",
+   "size": 18021186,
+   "sha256": "9915862063c1103b8470c47eda1c1c216d123ec35d5cbfd0fe0807980468e3b5",
+   "art": null
+  },
+  {
+   "guid": "youtube:ENnA0u8kqco",
+   "title": "הברכה שמרפאת מחלות חסרות מרפא | סוד ה\"אשר יצר\" | שיעור לילדים #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/ENnA0u8kqco.mp3",
+   "size": 16417450,
+   "sha256": "d5961049b6fa98120417654a01f806e2d2195f85f436d8d426281c164ef71dfb",
+   "art": null
+  },
+  {
+   "guid": "youtube:ZAm2TJM0ifw",
+   "title": "האבא שחזר מהשמיים כדי ללמד גמרא | כוחה המופלא של התורה | שיעור לילדים #8 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/ZAm2TJM0ifw.mp3",
+   "size": 17640311,
+   "sha256": "3885e9595f9ec0bdf79e7d8e62c432115e1b8731c65b7bc3ee9b1437fbd59b15",
+   "art": null
+  },
+  {
+   "guid": "youtube:cEoz1eDVo5g",
+   "title": "איך משה רבנו הפך לעשיר הכי גדול בעולם בלי לגעת בכסף? | שיעור לילדים #9 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/cEoz1eDVo5g.mp3",
+   "size": 12421669,
+   "sha256": "434923d18dbc613b48efc9af178d391979bfda25861e57508617577aa35a2eaf",
+   "art": null
+  },
+  {
+   "guid": "youtube:m8hzglWc2Q4",
+   "title": "לא ידע לפתוח ספר והפך לרב של רבי עקיבא | הסיפור של רבי אליעזר | שיעור לילדים #9 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/m8hzglWc2Q4.mp3",
+   "size": 15139153,
+   "sha256": "c6810f31f3d3e86fb74e6d192163de915f5a062db2db781611f3a30e53582565",
+   "art": null
+  },
+  {
+   "guid": "youtube:atsNF-7h3nY",
+   "title": "מי דחף את שלומי? למה אסור להאמין ללשון הרע של החברים | שיעור לילדים #10 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/atsNF-7h3nY.mp3",
+   "size": 15261704,
+   "sha256": "93313bad3e81669474b0d17f75e1dcb98b646ecb84af07e26a6bef6940ee9894",
+   "art": null
+  },
+  {
+   "guid": "youtube:WGfFzHYgbAY",
+   "title": "המחלה הסמויה שמכווצת את הלב | מה קורה לגוף של מי שלא מקנא? | שיעור לילדים #11 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/WGfFzHYgbAY.mp3",
+   "size": 14941350,
+   "sha256": "71883003db209fbaef12a878c59cbeb2e5b2477bb1ea5551130d6767f187c334",
+   "art": null
+  },
+  {
+   "guid": "youtube:8gW8xyD4XZE",
+   "title": "התלונה על המן והקונצרט של הפרות | הסוד שיביא לכם אושר אמיתי | שיעור לילדים #12 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/8gW8xyD4XZE.mp3",
+   "size": 14613463,
+   "sha256": "2f2bd906d82462503caedf02a3a3baba90d0df0496a783c7fbf335df6b56e53c",
+   "art": null
+  },
+  {
+   "guid": "youtube:cFShn85FMm8",
+   "title": "מי מרים יד על חבר | החרב של עשו ורעש החמור | שיעור לילדים #13 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/cFShn85FMm8.mp3",
+   "size": 15714647,
+   "sha256": "4b9319fac3a75fe8f67699bf105ab8943885077b132a52b87fb76e9a80fb04b8",
+   "art": null
+  },
+  {
+   "guid": "youtube:kKQ_auPvLvw",
+   "title": "היד הנסתרת שחילצה מאסון מירון | כוחו של כבוד בית כנסת | שיעור לילדים #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/kKQ_auPvLvw.mp3",
+   "size": 12262744,
+   "sha256": "7d24fd2f471684682dfdef76a280308d7f31661735c015eb0d5597795c114e2e",
+   "art": null
+  },
+  {
+   "guid": "youtube:04qtCR5usSs",
+   "title": "זהירות מגזל | הסיפורים שיפתחו לכם את השער לגן עדן | שיעור לילדים #14 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/04qtCR5usSs.mp3",
+   "size": 18427739,
+   "sha256": "dc83a7008ec99bc3584eb62b93f01b5561717889f246efa011b64d9acccbd756",
+   "art": null
+  },
+  {
+   "guid": "youtube:1nT7SVv84wk",
+   "title": "למה נחרב בית המקדש ואיך נתקן את זה היום? | שיעור לילדים #15 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/1nT7SVv84wk.mp3",
+   "size": 21075596,
+   "sha256": "b988bbb40eda918e028ac06a29aefc566367d3d7658eb6acdd2b6ad79fa68b4f",
+   "art": null
+  },
+  {
+   "guid": "youtube:Yih7-aKR1jU",
+   "title": "האם אפשר לברוח מגזירת שמיים? | שיעור לילדים #16 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/Yih7-aKR1jU.mp3",
+   "size": 15781701,
+   "sha256": "98376e97dfe38ab8e236d6fdb2935c59ea66e54d107eea21dd7a6e2f870b892c",
+   "art": null
+  },
+  {
+   "guid": "youtube:eew-QoWmhGE",
+   "title": "הצדיק שביקר בגן עדן! | למה רבי יהושע בן לוי נכנס חי לגן עדן? | שיעור לילדים #17 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/eew-QoWmhGE.mp3",
+   "size": 12224201,
+   "sha256": "e31882a7d66ccee3b9014ca59ffe65fcde108aeefec7f5db8153299a1cb68682",
+   "art": null
+  },
+  {
+   "guid": "youtube:i1nur1Hm5zU",
+   "title": "עקפו אותך בתור למגלשה? גלה מה השכר העצום של מי ששותק! | שיעור לילדים #18 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/i1nur1Hm5zU.mp3",
+   "size": 15007795,
+   "sha256": "04a914b2546ef6b8080712b456e3678056a14b5711587223667938616f912e68",
+   "art": null
+  },
+  {
+   "guid": "youtube:IRXeG_et2wg",
+   "title": "האם ברכת המזון יכולה להציל חיים ולהביא עושר? | שיעור לילדים #19 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/IRXeG_et2wg.mp3",
+   "size": 17852512,
+   "sha256": "4f7ce32e30ba2edb1f8c3089791f95a528c738a3c60f849d25f14b7ff0fd45ce",
+   "art": null
+  },
+  {
+   "guid": "youtube:o6NnvzQmgy4",
+   "title": "כוחו של דיבור | למה אסור לקלל ואיך שומרים על פה קדוש? | שיעור לילדים #20 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/o6NnvzQmgy4.mp3",
+   "size": 14292458,
+   "sha256": "c4a7cafa2ed50c8cfc150f22952598c052f003a5be30088b70c2665cd9611a11",
+   "art": null
+  },
+  {
+   "guid": "youtube:7S6Lel4oV4U",
+   "title": "איך שולחים חבילות של מצוות לגן עדן? | סיפורי איוב ומשל השועל בכרם | שיעור לילדים #21 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/7S6Lel4oV4U.mp3",
+   "size": 19404855,
+   "sha256": "92deae7752173ae5f79d34ace2ec558123b106bd9a0cd54cd1c6cfb3d1653701",
+   "art": null
+  },
+  {
+   "guid": "youtube:VAjXwS5vXJc",
+   "title": "למה החתולים רדפו אחריו באמצע הלילה?! - חמלה לזולת | שיעור לילדים #22 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/VAjXwS5vXJc.mp3",
+   "size": 18501717,
+   "sha256": "71234cf1db032087742322a4b78e6b979655063cc1e9fb1a220777a54e6201af",
+   "art": null
+  },
+  {
+   "guid": "youtube:7VxJY4OzOg8",
+   "title": "למה הקדוש ברוך הוא מחכה לשירה שלנו יותר מהמלאכים? | שיעור לילדים #23 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/7VxJY4OzOg8.mp3",
+   "size": 17405201,
+   "sha256": "b75ce64161609e0f59286f3e461a33ac98a4529bab8de7b7f6ca90b123a1d80c",
+   "art": null
+  },
+  {
+   "guid": "youtube:u2Jo53MriHc",
+   "title": "רק צעד אחד! ותגלה מה מחכה לך... | שיעור ילדים #23 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/u2Jo53MriHc.mp3",
+   "size": 13525353,
+   "sha256": "3010aa5204754f9c66e6b54f7d0bfe9a62d9d2a5e46fb4b81ee8bcf8670cfef4",
+   "art": null
+  },
+  {
+   "guid": "youtube:B773gjSPPoI",
+   "title": "איך הוא חזר 4,000 פעמים?! | סיפורים מופלאים על גדולי ישראל | שיעור ילדים #24 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/B773gjSPPoI.mp3",
+   "size": 17480450,
+   "sha256": "4da47aa0a34c2123e3ce93d429a7801b1f5b90f848b3e3be7c6824bf3735d894",
+   "art": null
+  },
+  {
+   "guid": "youtube:egMgklECHiY",
+   "title": "החלטה קטנה שהצילה חיים! | סיפורי ניסים וכוחה של נטילת ידיים | שיעור לילדים #25 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/egMgklECHiY.mp3",
+   "size": 22197228,
+   "sha256": "7dc4a3dc242e999011f8aa27d0482577aa11e49dc5c1b531525e24990e27387c",
+   "art": null
+  },
+  {
+   "guid": "youtube:bfaoyivYnmE",
+   "title": "שבועה אחת שהובילה לאסון נורא! | הסיפור המטלטל על כוחה של שבועה | שיעור לילדים #26 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/bfaoyivYnmE.mp3",
+   "size": 16630958,
+   "sha256": "0f4a77239a7a37d44e20dba421ef67700ecfea466765e9c54a764274d1b784b1",
+   "art": null
+  },
+  {
+   "guid": "youtube:uTBftEMNWEM",
+   "title": "הוא התעכב – והעני מת! | הסיפור המטלטל על זריזות במצוות | שיעור לילדים #27 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/uTBftEMNWEM.mp3",
+   "size": 17153182,
+   "sha256": "15573ea64420cc98fd9f0209d8e5f1c0475a8a11ebffc81faff43b6e8ddddd30",
+   "art": null
+  },
+  {
+   "guid": "youtube:bTblXE5pKjU",
+   "title": "הרכב נמחץ – וכולם ניצלו! | הסיפורים המדהימים על כוחה של קריאת שמע | שיעור לילדים #28 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/bTblXE5pKjU.mp3",
+   "size": 18636228,
+   "sha256": "00da2d3558eeacdf22cd78078459ce13ddd0b6f13964d5022911b8b9c497a5c6",
+   "art": null
+  },
+  {
+   "guid": "youtube:eSxnw0Ki7lU",
+   "title": "הסוד המחריד שהרפתן הסתיר! | סיפורים מדהימים על איסור חלב נוכרי | שיעור לילדים #29 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/eSxnw0Ki7lU.mp3",
+   "size": 13973365,
+   "sha256": "c7e40414cac0a557292e94e84d71caf8b51c62c4d759284c1f2d656bd134c504",
+   "art": null
+  },
+  {
+   "guid": "youtube:bmm3LgrRqz8",
+   "title": "לפעמים עדיף פשוט לשתוק! | סיפורים מדהימים על כוחה העצום של השתיקה | סדרת המידות #9 – הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/bmm3LgrRqz8.mp3",
+   "size": 43812204,
+   "sha256": "de4e9e459c3bf8217deedc07f4e6118d02f034b3b9b53777746d50b30591eaeb",
+   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/bmm3LgrRqz8.jpg"
+  },
+  {
+   "guid": "youtube:M-PFPr7mfZU",
+   "title": "כולם צחקו עליו – עד שהאמת התגלתה! | איך מתמודדים עם לחץ חברתי? | שיעור לילדים #30 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/M-PFPr7mfZU.mp3",
+   "size": 18114295,
+   "sha256": "845941e0fb2c9ebfc98ec3ed9f98d51a3069dd578d0d0fc34b9341e18e30f386",
+   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/M-PFPr7mfZU.jpg"
+  },
+  {
+   "guid": "youtube:NTb2GpNu3Jw",
+   "title": "הסוד לסמכות הורית | למה ילדים באמת זקוקים לגבולות? | סדרת החינוך #5 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/NTb2GpNu3Jw.mp3",
+   "size": 46558478,
+   "sha256": "eb883447ad8c29085c20ef1e14dc4dc44c9902757c2b1e1a065594abbb838bd1",
+   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/NTb2GpNu3Jw.jpg"
+  },
+  {
+   "guid": "youtube:tT_ToPAE1Pc",
+   "title": "רק שידע שהוא יהודי | הסיפור שהביא את הרב לבכי | קצרצרים #18 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tT_ToPAE1Pc.mp3",
+   "size": 3619740,
+   "sha256": "2e62b879b10d341f9f4ffd93279cf8c832833d06dd5b5ae10cfb1037f99316ff",
+   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tT_ToPAE1Pc.jpg"
+  },
+  {
+   "guid": "youtube:I-EI72ksCEM",
+   "title": "הטעות שעלתה לו ביוקר! | הסוד של שתי מילים בגמרא | קצרצרים #29 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/I-EI72ksCEM.mp3",
+   "size": 4338216,
+   "sha256": "ee10b3f4e756cf24cd0fe5e8c979ce5092e5aa00295056f0a67e59006a7f9ac9",
+   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/I-EI72ksCEM.jpg"
+  },
+  {
+   "guid": "youtube:_TBNVgwNP6M",
+   "title": "הם איבדו הכול ברגע! | הטעות הגורלית של ראובן ועשיו | קצרצרים #24 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/_TBNVgwNP6M.mp3",
+   "size": 2921967,
+   "sha256": "a1829904a03ef136a0d0f9469b2242897de3a8b0d71c54134ae7ae841c3c14ac",
+   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/_TBNVgwNP6M.jpg"
+  },
+  {
+   "guid": "youtube:oF3wRCA58g8",
+   "title": "הוא התלהב – ואז התחרט! | הסכנה בהחלטות פזיזות | קצרצרים #22 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/oF3wRCA58g8.mp3",
+   "size": 1942992,
+   "sha256": "870b7120ffff0c00e5e0362fbdc643b407177f705d9b3deb5169bb48c4582950",
+   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/oF3wRCA58g8.jpg"
+  }
+ ]
+}
