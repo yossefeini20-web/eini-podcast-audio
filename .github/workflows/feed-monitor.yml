@@ -1,0 +1,51 @@
+# External availability check of the podcast RSS feed - runs on GitHub's servers, independent of the origin server.
+# The feed URL is an encrypted repository secret (FEED_URL) so the origin address is not published.
+# A failed run makes GitHub e-mail the repository owner.
+name: feed-monitor
+on:
+  schedule:
+    - cron: "17 * * * *"   # hourly
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check feed and a sample of audio files
+        env:
+          FEED_URL: ${{ secrets.FEED_URL }}
+          MIN_ITEMS: "200"
+        run: |
+          python3 - <<'PY'
+          import os, random, sys, time, urllib.request, xml.etree.ElementTree as E
+          url = os.environ["FEED_URL"]
+          def get(u, method="GET", rng=None):
+              h = {"User-Agent": "feed-monitor/1.0"}
+              if rng: h["Range"] = rng
+              for i in range(3):
+                  try:
+                      return urllib.request.urlopen(urllib.request.Request(u, headers=h, method=method), timeout=30)
+                  except Exception as e:
+                      err = e; time.sleep(10 * (i + 1))
+              raise err
+          r = get(url)
+          items = E.fromstring(r.read()).findall("./channel/item")
+          print(f"feed HTTP {r.status}, items={len(items)}")
+          if len(items) < int(os.environ["MIN_ITEMS"]):
+              sys.exit(f"too few items: {len(items)}")
+          guids = [i.findtext("guid") for i in items]
+          if len(set(guids)) != len(guids):
+              sys.exit("duplicate guids in feed")
+          bad = []
+          for it in random.sample(items, 5):
+              enc = it.find("enclosure").get("url")
+              try:
+                  s = get(enc, rng="bytes=0-1023").status
+                  if s not in (200, 206): bad.append(f"HTTP {s}")
+              except Exception as e:
+                  bad.append(type(e).__name__)
+          print("sample audio:", "OK" if not bad else bad)
+          if bad: sys.exit("audio files unreachable")
+          PY
