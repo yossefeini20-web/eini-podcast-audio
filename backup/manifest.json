@@ -1776,7 +1776,7 @@
    "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/bmm3LgrRqz8.mp3",
    "size": 43812204,
    "sha256": "de4e9e459c3bf8217deedc07f4e6118d02f034b3b9b53777746d50b30591eaeb",
-   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/bmm3LgrRqz8.jpg"
+   "art": null
   },
   {
    "guid": "youtube:M-PFPr7mfZU",
@@ -1784,7 +1784,7 @@
    "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/M-PFPr7mfZU.mp3",
    "size": 18114295,
    "sha256": "845941e0fb2c9ebfc98ec3ed9f98d51a3069dd578d0d0fc34b9341e18e30f386",
-   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/M-PFPr7mfZU.jpg"
+   "art": null
   },
   {
    "guid": "youtube:NTb2GpNu3Jw",
@@ -1792,7 +1792,7 @@
    "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/NTb2GpNu3Jw.mp3",
    "size": 46558478,
    "sha256": "eb883447ad8c29085c20ef1e14dc4dc44c9902757c2b1e1a065594abbb838bd1",
-   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/NTb2GpNu3Jw.jpg"
+   "art": null
   },
   {
    "guid": "youtube:tT_ToPAE1Pc",
@@ -1800,7 +1800,7 @@
    "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tT_ToPAE1Pc.mp3",
    "size": 3619740,
    "sha256": "2e62b879b10d341f9f4ffd93279cf8c832833d06dd5b5ae10cfb1037f99316ff",
-   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/tT_ToPAE1Pc.jpg"
+   "art": null
   },
   {
    "guid": "youtube:I-EI72ksCEM",
@@ -1808,7 +1808,7 @@
    "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/I-EI72ksCEM.mp3",
    "size": 4338216,
    "sha256": "ee10b3f4e756cf24cd0fe5e8c979ce5092e5aa00295056f0a67e59006a7f9ac9",
-   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/I-EI72ksCEM.jpg"
+   "art": null
   },
   {
    "guid": "youtube:_TBNVgwNP6M",
@@ -1816,7 +1816,7 @@
    "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/_TBNVgwNP6M.mp3",
    "size": 2921967,
    "sha256": "a1829904a03ef136a0d0f9469b2242897de3a8b0d71c54134ae7ae841c3c14ac",
-   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/_TBNVgwNP6M.jpg"
+   "art": null
   },
   {
    "guid": "youtube:oF3wRCA58g8",
@@ -1824,7 +1824,39 @@
    "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/oF3wRCA58g8.mp3",
    "size": 1942992,
    "sha256": "870b7120ffff0c00e5e0362fbdc643b407177f705d9b3deb5169bb48c4582950",
-   "art": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/oF3wRCA58g8.jpg"
+   "art": null
+  },
+  {
+   "guid": "youtube:27TJcQIEzyg",
+   "title": "הפלסטיקה של הענווה: איך מיישמים שפלות ביומיום? | סדרת המידות #2 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/27TJcQIEzyg.mp3",
+   "size": 35459147,
+   "sha256": "d9b90793f7b765f50846dfddbcddb7d6d925db5dfca998835f81fe571da26d6e",
+   "art": null
+  },
+  {
+   "guid": "youtube:OGXVnnuvv4k",
+   "title": "למה הכבוד הוא \"מר ממוות\"? המבחן האמיתי של הענווה | סדרת המידות #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/OGXVnnuvv4k.mp3",
+   "size": 22923197,
+   "sha256": "df052264727ed00be5103d7f85757521d2c9513278200b085a1d4cbaea8d6710",
+   "art": null
+  },
+  {
+   "guid": "youtube:0Vguq7HvCMg",
+   "title": "למה הכבוד באמת מקצר את החיים? סוד \"שנאת הרבנות\" | סדרת המידות #3 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/0Vguq7HvCMg.mp3",
+   "size": 29885037,
+   "sha256": "2ecc96301f43c5961508b28015b10245ad191bed8561164f251646b3be146b94",
+   "art": null
+  },
+  {
+   "guid": "youtube:f58RoKKM8gU",
+   "title": "קריאת מגילת אסתר בנוסח עדות המזרח | פורים תשפ\"ה | בית הכנסת אהבת עולם",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/f58RoKKM8gU.mp3",
+   "size": 34093027,
+   "sha256": "6087b3ea574b416446219a115b10a4d2b14fc279442305edce0752a1d3c189c3",
+   "art": null
   }
  ]
 }
