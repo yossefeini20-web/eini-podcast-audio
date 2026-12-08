@@ -1873,6 +1873,22 @@
    "size": 44351673,
    "sha256": "82b3f7eddbd6208055172da451b6a2c72a2708047f0e3b656800bb42cd5eda45",
    "art": null
+  },
+  {
+   "guid": "youtube:6HK2f6M9upA",
+   "title": "האחים זרקו אותו לבור – איך יוסף החזיר להם? | לא תיקום ולא תיטור | שיעור לילדים #32 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/6HK2f6M9upA.mp3",
+   "size": 11732060,
+   "sha256": "87a7c7633410b6b879245f44c2dbe219cea279152c04b2d5f9a0aaf6a105cbf1",
+   "art": null
+  },
+  {
+   "guid": "youtube:WAJCN8JxXds",
+   "title": "אל תזלזלו בדברים הקטנים! הסוד הגדול של חנוכה | חגים ומועדים #7 - הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/WAJCN8JxXds.mp3",
+   "size": 43204659,
+   "sha256": "e7b439a54c877945046d18d3819aaa52d4e5e4fc1225a12bcc13a677870c2aa1",
+   "art": null
   }
  ]
 }
