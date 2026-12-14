@@ -1889,6 +1889,14 @@
    "size": 43204659,
    "sha256": "e7b439a54c877945046d18d3819aaa52d4e5e4fc1225a12bcc13a677870c2aa1",
    "art": null
+  },
+  {
+   "guid": "youtube:HeADBKmb7T0",
+   "title": "עבירה בכוונה? | על קצה הלשון #51 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/HeADBKmb7T0.mp3",
+   "size": 2000930,
+   "sha256": "93b049aade3c8597aed92d5b2376dad38d90d19d5cf6ff61ca24943882a0f91f",
+   "art": null
   }
  ]
 }
