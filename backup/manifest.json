@@ -1897,6 +1897,22 @@
    "size": 2000930,
    "sha256": "93b049aade3c8597aed92d5b2376dad38d90d19d5cf6ff61ca24943882a0f91f",
    "art": null
+  },
+  {
+   "guid": "youtube:gNr9LhZnDW4",
+   "title": "המשפט ששינה את גורלו של המלך! | כוח הדיבור | שיעור לילדים #33 | הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/gNr9LhZnDW4.mp3",
+   "size": 18419888,
+   "sha256": "5b4cb2db1b025bd97cc32046d6ffaea0dfc14d070499ddb1926a6bbf0d1b6e9c",
+   "art": null
+  },
+  {
+   "guid": "youtube:SVnsqZjP4ZA",
+   "title": "הוא סירב לפתוח את הקניון בשבת – ולא תאמינו מה קרה! | כוחה של השבת | סדרת המוסר – הרב יצחק עיני",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/SVnsqZjP4ZA.mp3",
+   "size": 45183625,
+   "sha256": "b9f161e06bfa579f42a73b78743af2466868c1a0c1d9689c855e86fd44c07f79",
+   "art": null
   }
  ]
 }
