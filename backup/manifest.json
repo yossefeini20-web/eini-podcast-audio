@@ -1913,6 +1913,14 @@
    "size": 45183625,
    "sha256": "b9f161e06bfa579f42a73b78743af2466868c1a0c1d9689c855e86fd44c07f79",
    "art": null
+  },
+  {
+   "guid": "youtube:rxOEz9kUgbA",
+   "title": "40% תפילה, 60% קבלת הדין! הסוד להמתקת הגזירות | פרשת ויגש – הרב יצחק עיני שליט\"א",
+   "audio": "https://github.com/yossefeini20-web/eini-podcast-audio/releases/download/audio-v1/rxOEz9kUgbA.mp3",
+   "size": 31069323,
+   "sha256": "0863d1f6a5d48f5eb3fe96be6ce114b1268c927ed6acca666f42526a6e04bca4",
+   "art": null
   }
  ]
 }
